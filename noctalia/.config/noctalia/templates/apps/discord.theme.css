@@ -16,27 +16,63 @@
   --background-surface-higher: @@surface_container@@ !important;
   --background-surface-highest: @@outline_variant@@ !important;
   --background-mod-subtle: @@surface_container@@ !important;
-  --text-normal: @@on_surface@@ !important;
-  --text-primary: @@on_surface@@ !important;
-  --text-default: @@on_surface@@ !important;
-  --text-muted: @@terminal_normal_white@@ !important;
-  --header-primary: @@on_surface@@ !important;
+  --text-normal: @@terminal_foreground@@ !important;
+  --text-primary: @@terminal_foreground@@ !important;
+  --text-default: @@terminal_foreground@@ !important;
+  --text-muted: @@on_surface@@ !important;
+  --header-primary: @@terminal_foreground@@ !important;
   --header-secondary: @@on_surface_variant@@ !important;
   --interactive-normal: @@on_surface_variant@@ !important;
-  --interactive-active: @@primary@@ !important;
+  --interactive-active: @@orange@@ !important;
   --channels-default: @@on_surface_variant@@ !important;
   --channel-icon: @@on_surface_variant@@ !important;
-  --brand-500: @@primary@@ !important;
-  --brand-560: @@primary@@ !important;
-  --brand-experiment: @@primary@@ !important;
-  --text-link: @@primary@@ !important;
-  --button-filled-brand-background: @@primary@@ !important;
-  --button-filled-brand-text: @@on_primary@@ !important;
+  --brand-500: @@orange@@ !important;
+  --brand-560: @@orange@@ !important;
+  --brand-experiment: @@orange@@ !important;
+  --text-link: @@orange@@ !important;
+  --button-filled-brand-background: @@orange@@ !important;
+  --button-filled-brand-text: @@selection_fg@@ !important;
   --background-mentioned: @@surface_container@@ !important;
   --background-message-hover: @@surface_container@@ !important;
   --scrollbar-auto-thumb: @@outline_variant@@ !important;
   --scrollbar-auto-track: @@surface@@ !important;
   --channeltextarea-background: @@surface_container@@ !important;
   --input-background: @@surface@@ !important;
-  --background-accent: @@primary@@ !important;
+  --background-accent: @@orange@@ !important;
 }
+
+/* Current Discord tokens are scoped on inner theme containers as well. */
+:root, .theme-dark, .theme-light, [class*="theme-dark"], [class*="theme-light"] {
+  --chat-background: @@surface@@ !important;
+  --chat-background-default: @@surface@@ !important;
+  --background-chat: @@surface@@ !important;
+  --bg-overlay-chat: @@surface@@ !important;
+  --input-background: @@input_bg@@ !important;
+  --input-background-default: @@input_bg@@ !important;
+  --input-text-default: @@input_text@@ !important;
+  --input-text-placeholder: @@on_surface@@ !important;
+  --channeltextarea-background: @@input_bg@@ !important;
+  --textbox-markdown-syntax: @@on_surface@@ !important;
+  --text-brand: @@orange@@ !important;
+}
+/* Cover both channelTextArea_hash and newer hash-channelTextArea class names. */
+[class*="channelTextArea"] [class*="themedBackground"],
+[class*="channelTextArea"] [class*="scrollableContainer"] {
+  background: @@input_bg@@ !important;
+  color: @@input_text@@ !important;
+  box-shadow: inset 0 0 0 1px @@outline_variant@@;
+}
+[class*="channelTextArea"] [class*="themedBackground"]:focus-within,
+[class*="channelTextArea"] [class*="scrollableContainer"]:focus-within {
+  box-shadow: inset 0 0 0 2px @@focus_border@@;
+}
+[class*="channelTextArea"] [role="textbox"],
+[class*="channelTextArea"] [class*="slateTextArea"] {
+  background-color: transparent !important;
+  color: @@input_text@@ !important;
+  caret-color: @@orange_bright@@ !important;
+}
+[class*="channelTextArea"] [class*="placeholder"] {
+  color: @@on_surface@@ !important;
+}
+::selection { background: @@selection_bg@@ !important; color: @@selection_fg@@ !important; }
