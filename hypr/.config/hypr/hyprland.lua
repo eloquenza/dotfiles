@@ -453,7 +453,7 @@ hl.bind(mod .. " + period", hl.dsp.exec_cmd("~/.local/bin/scripts/switch-audio-o
 -- Dashboard
 hl.bind(mod .. " + ESCAPE ", noctalia("panel-toggle control-center"))
 -- Lockscreen
-hl.bind(mod .. " + L ", noctalia("lockScreen lock"), {locked = true})
+hl.bind(mod .. " + L ", noctalia("session lock"), {locked = true})
 -- App Launcher
 hl.bind(mod .. " + D ", noctalia("panel-toggle launcher"))
 -- Overview
