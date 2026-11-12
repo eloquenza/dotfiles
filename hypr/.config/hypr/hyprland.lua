@@ -533,7 +533,7 @@ hl.window_rule({
     match = {
         class = "(?i)^(org\\.wezfurlong\\.wezterm|wezterm|code|code-oss|code-url-handler|code-oss-url-handler|vscodium|codium|kitty|Alacritty|foot|footclient|org\\.gnome\\.Terminal|gnome-terminal-server|konsole|org\\.kde\\.konsole|nvim|neovim|neovide|goneovim|emacs|Emacs|org\\.gnu\\.Emacs|kate|org\\.kde\\.kate|gedit|org\\.gnome\\.TextEditor|sublime_text|sublime-text)$",
     },
-    opacity = "0.9 override 0.9 override",
+    opacity = "0.95 override 0.90 override",
 })
 
 -- Keep fullscreen windows opaque, including fullscreen terminals and editors.
