@@ -47,3 +47,7 @@ output_path = "~/.local/share/Steam/millennium/themes/Material-Theme/css/main/co
 [theme.templates.user.shared_neovim]
 input_path = "templates/neovim.lua"
 output_path = "~/.config/nvim/colors/noctalia.lua"
+
+[theme.templates.user.shared_fzf]
+input_path = "templates/fzf.fish"
+output_path = "~/.config/fzf/themes/noctalia.fish"
