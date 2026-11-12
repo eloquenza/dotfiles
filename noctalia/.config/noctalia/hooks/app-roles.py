@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Render app-specific roles after Noctalia renders its shared core palette."""
 from pathlib import Path
-import argparse,json,re,tempfile,os,subprocess,fcntl
+import argparse,json,re,tempfile,os,subprocess,fcntl,hashlib
 parser=argparse.ArgumentParser()
 parser.add_argument('--context',type=Path,default=Path.home()/'.local/state/noctalia/app-context.json')
 parser.add_argument('--stage',type=Path,help='Render into this directory without activation hooks')
@@ -26,11 +26,8 @@ def luminance(value):
 a,b=sorted([luminance(colors['selection_bg']),luminance(colors['selection_fg'])])
 if (b+.05)/(a+.05)<4.5:raise ValueError('Selected text contrast is too low')
 routes={
- 'qt.conf':['.config/qt5ct/colors/noctalia.conf','.config/qt6ct/colors/noctalia.conf'],
- 'kde.colors':['.local/share/color-schemes/noctalia.colors'],
  'gtk3.css':['.config/gtk-3.0/noctalia.css'],
- 'gtk4.css':['.config/gtk-4.0/noctalia.css'],
- 'discord.theme.css':['.config/vesktop/themes/noctalia.theme.css','.config/Vencord/themes/noctalia.theme.css'],
+ 'discord.theme.css':['.config/vesktop/themes/noctalia.theme.css'],
  'spotify.ini':['.config/spicetify/Themes/Noctalia/color.ini'],
  'spotify.css':['.config/spicetify/Themes/Noctalia/user.css'],
  'fzf.fish':['.config/fzf/themes/noctalia.fish'],
@@ -42,6 +39,7 @@ for name in routes:
  rendered[name]=re.sub(r'@@([a-z_]+)@@',lambda m:colors[m[1]],text)
 def write_changed(path,text):
  path.parent.mkdir(parents=True,exist_ok=True)
+ if path.is_symlink():raise ValueError('Refusing to replace a symlink output: '+str(path))
  if path.exists() and path.read_text()==text:return False
  fd,name=tempfile.mkstemp(prefix=path.name+'.',dir=path.parent)
  try:
@@ -62,7 +60,9 @@ else:
   for name,paths in routes.items():
    for path in paths:
     if write_changed(Path.home()/path,rendered[name]):changed.add(name)
-  subprocess.run(['python3',str(config/'hooks/system-palette.py')],check=True)
-  if changed & {'spotify.ini','spotify.css'}:
+  spotify_digest=hashlib.sha256((rendered['spotify.ini']+'\n'+rendered['spotify.css']).encode()).hexdigest()
+  spotify_marker=args.context.with_suffix('.spotify.sha256')
+  if not spotify_marker.exists() or spotify_marker.read_text()!=spotify_digest:
    subprocess.run(['bash',str(config/'hooks/spotify.sh')],check=True)
+   write_changed(spotify_marker,spotify_digest)
  print('Applied app roles; changed: '+(', '.join(sorted(changed)) or 'none'))
