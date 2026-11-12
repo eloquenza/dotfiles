@@ -19,6 +19,7 @@ def color(key,seen=()):
  return color(value,(*seen,key))
 for key in raw:colors[key]=color(key)
 colors.update({key+'_hex':value[1:] for key,value in list(colors.items())})
+colors.update({key+'_rgb':', '.join(str(int(value[i:i+2],16)) for i in (1,3,5)) for key,value in list(colors.items()) if re.fullmatch(r'#[0-9a-f]{6}',value)})
 def luminance(value):
  v=[int(value[i:i+2],16)/255 for i in (1,3,5)]
  return sum(w*(x/12.92 if x<=.04045 else ((x+.055)/1.055)**2.4) for x,w in zip(v,[.2126,.7152,.0722]))

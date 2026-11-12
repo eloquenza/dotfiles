@@ -1,1 +1,40 @@
-/* App-role styling is filled in with the Spotify integration. */
+/* Noctalia application roles: color states only; preserve Spotify layout. */
+:root, .encore-dark-theme, .encore-light-theme {
+  --spice-button: @@orange@@;
+  --spice-button-active: @@orange_bright@@;
+  --spice-rgb-button: @@orange_rgb@@;
+  --essential-bright-accent: @@orange@@;
+  --text-bright-accent: @@orange@@;
+  --background-bright-accent: @@orange@@;
+  --background-highlight: @@surface_container@@;
+  --text-base: @@terminal_foreground@@;
+  --text-subdued: @@on_surface@@;
+}
+.encore-bright-accent-set {
+  --background-base: @@orange@@;
+  --background-highlight: @@orange_bright@@;
+  --background-press: @@orange@@;
+  --text-base: @@selection_fg@@;
+  --text-subdued: @@selection_fg@@;
+  --essential-base: @@selection_fg@@;
+}
+[data-testid="tracklist-row"]:hover,
+.main-trackList-trackListRow:hover {
+  background-color: color-mix(in srgb, @@orange@@ 16%, @@surface@@) !important;
+}
+[data-testid="tracklist-row"][aria-selected="true"],
+.main-trackList-trackListRow[aria-selected="true"] {
+  background-color: @@selection_bg@@ !important;
+  color: @@selection_fg@@ !important;
+  --text-base: @@selection_fg@@;
+  --text-subdued: @@selection_fg@@;
+  --text-bright-accent: @@selection_fg@@;
+  --essential-base: @@selection_fg@@;
+  --essential-subdued: @@selection_fg@@;
+}
+[data-testid="tracklist-row"][aria-selected="true"] :is(a,span,div,button),
+.main-trackList-trackListRow[aria-selected="true"] :is(a,span,div,button) {
+  color: @@selection_fg@@ !important;
+}
+[data-testid="context-item-link"], a:hover { color: @@orange_bright@@; }
+::selection { background: @@selection_bg@@; color: @@selection_fg@@; }
