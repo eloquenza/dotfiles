@@ -9,7 +9,9 @@
   "display": {
     "color": {
       "keys": "{{colors.primary.default.hex}}",
-      "title": "{{colors.secondary.default.hex}}"
+      "title": "{{colors.terminal_foreground.default.hex}}",
+      "output": "{{colors.terminal_foreground.default.hex}}",
+      "separator": "{{colors.on_surface.default.hex}}"
     },
     "percent": {
       "color": {
@@ -18,5 +20,36 @@
         "red": "{{colors.terminal_normal_red.default.hex}}"
       }
     }
-  }
+  },
+  "modules": [
+    "title",
+    "separator",
+    "os",
+    "host",
+    "kernel",
+    "uptime",
+    "packages",
+    "shell",
+    "display",
+    "de",
+    "wm",
+    "wmtheme",
+    "theme",
+    "icons",
+    "font",
+    "cursor",
+    "terminal",
+    "terminalfont",
+    "cpu",
+    "gpu",
+    "memory",
+    "swap",
+    "disk",
+    "localip",
+    "battery",
+    "poweradapter",
+    "locale",
+    "break",
+    "colors"
+  ]
 }
