@@ -18,7 +18,7 @@
     "mOnHover": "#cad8d9",
     "terminal": {
       "background": "#103c48",
-      "foreground": "#adbcbc",
+      "foreground": "#fbf3db",
       "cursor": "#cad8d9",
       "normal": {
         "black": "#184956",
@@ -42,7 +42,7 @@
       },
       "cursorText": "#103c48",
       "selectionBg": "#2d5b69",
-      "selectionFg": "#cad8d9"
+      "selectionFg": "#fbf3db"
     }
   },
   "light": {
