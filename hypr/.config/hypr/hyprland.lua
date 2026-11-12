@@ -244,7 +244,7 @@ hl.config({
 
     general = {
         col = {
-            active_border = "rgb(" .. primary .. ") rgb(" .. secondary .. ") 45deg",
+            active_border = { colors = { "rgb(" .. primary .. ")", "rgb(" .. secondary .. ")" }, angle = 45 },
             inactive_border = "rgb(" .. border_inactive .. ")",
         },
         allow_tearing = true,
