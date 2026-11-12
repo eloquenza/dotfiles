@@ -226,6 +226,8 @@ tabline.setup({
     options = {
         icons_enabled = true,
         tabs_enabled = true,
+        -- The tabline plugin otherwise defaults to Catppuccin.
+        theme = is_linux and wezterm.color.load_scheme(wezterm.config_dir .. "/colors/Noctalia.toml") or config.color_scheme,
         theme_overrides = {},
         section_separators = {
         left = wezterm.nerdfonts.pl_left_hard_divider,
