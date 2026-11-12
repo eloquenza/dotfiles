@@ -494,15 +494,6 @@ hl.layer_rule({
 })
 
 hl.layer_rule({
-    name = "wallpapers",
-    match = {
-        namespace = "hyprpaper"
-    },
-
-    no_anim = true,
-})
-
-hl.layer_rule({
   name = "noctalia",
   match = {
     namespace = "^noctalia-(bar-.+|notification|dock|panel|attached-panel|osd|window-switcher)$",
