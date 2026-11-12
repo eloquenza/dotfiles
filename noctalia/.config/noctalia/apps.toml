@@ -59,3 +59,8 @@ output_path = "~/.config/fish/themes/noctalia.fish"
 [theme.templates.user.shared_fastfetch]
 input_path = "templates/fastfetch.jsonc"
 output_path = "~/.config/fastfetch/config.jsonc"
+
+[theme.templates.user.shared_firefox]
+input_path = "templates/firefox-pywalfox.json"
+output_path = "~/.cache/wal/colors.json"
+post_action = "firefox-theme"
