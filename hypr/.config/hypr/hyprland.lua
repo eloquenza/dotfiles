@@ -357,14 +357,6 @@ hl.animation({
     bezier = "liner",
 })
 hl.animation({
-    leaf = "borderangle",
-    enabled = true,
-    -- todo: check
-    speed = 0.1,
-    bezier = "liner",
-    style = "loop"
-})
-hl.animation({
     leaf = "fade",
     enabled = true,
     -- todo: check
