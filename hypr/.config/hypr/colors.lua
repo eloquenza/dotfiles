@@ -3,7 +3,7 @@ background = "0f1416"
 foreground = "dee3e6"
 
 border_active = "fbf3db"
-border_inactive = "103c48"
+border_inactive = "181818"
 
 primary = "86d1e9"
 secondary = "b2cad3"

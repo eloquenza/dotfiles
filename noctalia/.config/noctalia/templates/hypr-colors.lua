@@ -5,5 +5,6 @@ primary = "{{colors.primary.default.hex_stripped}}"
 secondary = "{{colors.secondary.default.hex_stripped}}"
 tertiary = "{{colors.tertiary.default.hex_stripped}}"
 error = "{{colors.error.default.hex_stripped}}"
-border_active = "{{colors.primary.default.hex_stripped}}"
-border_inactive = "{{colors.outline_variant.default.hex_stripped}}"
+-- Selenized warm white and black keep window focus distinct from accent colors.
+border_active = "fbf3db"
+border_inactive = "181818"

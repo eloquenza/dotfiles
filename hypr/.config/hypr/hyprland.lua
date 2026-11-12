@@ -244,7 +244,7 @@ hl.config({
 
     general = {
         col = {
-            active_border = { colors = { "rgb(" .. primary .. ")", "rgb(" .. secondary .. ")" }, angle = 45 },
+            active_border = "rgb(" .. border_active .. ")",
             inactive_border = "rgb(" .. border_inactive .. ")",
         },
         allow_tearing = true,
@@ -350,14 +350,7 @@ hl.animation({
     bezier = "wind",
     style = "slide"
 })
--- Animate the gradient once on activation, without a continuous render loop.
-hl.animation({
-    leaf = "borderangle",
-    enabled = true,
-    speed = 5,
-    bezier = "liner",
-    style = "once",
-})
+-- Interpolate from the current border color when window focus changes.
 hl.animation({
     leaf = "border",
     enabled = true,

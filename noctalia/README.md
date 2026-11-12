@@ -3,7 +3,8 @@
 Noctalia selects the palette and renders Hyprland Lua colors, WezTerm colors,
 and a declarative VS Code theme. Selenized sRGB values come from
 https://github.com/jan-warchol/selenized/blob/master/the-values.md.
-The cyan primary and blue secondary supply the compositor border gradient.
+Window borders use Selenized warm white (#fbf3db) and near-black (#181818),
+with color interpolation on focus changes. App accents remain cyan and blue.
 
 Link `.config/noctalia/appearance.toml`, its `palettes/Selenized.json`, and its
 `templates/` files into `~/.config/noctalia/`. Noctalia GUI settings override
