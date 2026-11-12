@@ -27,3 +27,9 @@ hook_async = false
 [theme.templates.user.shared_discord]
 input_path = "templates/discord.theme.css"
 output_path = ["~/.config/vesktop/themes/noctalia.theme.css", "~/.config/Vencord/themes/noctalia.theme.css"]
+
+[theme.templates.user.shared_spotify]
+input_path = "templates/spotify.ini"
+output_path = "~/.config/spicetify/Themes/Noctalia/color.ini"
+post_hook = "bash ~/.config/noctalia/hooks/spotify.sh"
+hook_async = false
