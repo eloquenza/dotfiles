@@ -1,0 +1,33 @@
+# Application palette integration
+
+`apps.toml` uses Noctalia's existing palette without changing shell appearance.
+Generated application files are not committed. Toolkit templates are adapted
+from the installed Noctalia built-ins; color roles absent from fixed palettes
+map to Selenized's explicit surface and ANSI roles.
+
+GTK imports are appended to local user stylesheets; existing symlink targets
+are preserved. Qt5ct/Qt6ct retain their widget styles and other preferences.
+KDE color sections merge into kdeglobals without replacing unrelated settings.
+
+Discord/Vesktop uses palette variables only, without downloaded CSS or layout
+changes. Betterbird uses palette-only CSS and the profile wiring adapted from
+https://github.com/noctalia-dev/community-templates/tree/main/betterbird.
+Only profiles identified as Betterbird are touched.
+
+Spotify needs Spicetify and the Noctalia theme selected with color scheme
+Selenized; `spicetify backup apply --no-restart` performs initial setup.
+The user-local CLI release was verified against its GitHub asset digest.
+Spotify updates may require running backup/apply again.
+
+Steam needs Millennium and the Material-Theme skin from
+https://github.com/kuska1/Material-Theme, with Color=Matugen and Appearance=Dark.
+Millennium 3.6 stores themes in Steam/millennium/themes; legacy paths can link
+there. Restart Steam after installing its theming dependency.
+
+Neovim loads its generated native colorscheme on startup, with a fallback to
+its existing theme; no new plugin is required. Existing running editors can
+use `:colorscheme noctalia` to load the generated colors.
+
+Close and reopen GTK/Qt/KDE applications, Betterbird, and Discord/Vesktop to
+ensure all styles reload. Noctalia's template hooks update files on later
+palette changes. App restarts are deliberately left to the user.
