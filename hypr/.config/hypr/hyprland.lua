@@ -511,26 +511,26 @@ hl.layer_rule({
 -- See https://wiki.hypr.land/Configuring/Window-Rules/ for more
 -- See https://wiki.hypr.land/Configuring/Workspace-Rules/ for workspace rules
 
---- opacity rules
+--- Keep ordinary apps opaque, with transparency for terminals and editors.
 hl.window_rule({
     name = "opacity-windows",
-    match = {
-        float = true,
-        float = false,
-    },
-
-    -- swapped from 0.9 due to bug in proton-based games
-    opacity = 0.9,
-    border_size = 3,
-    decorate = true,
-    no_anim = false,
+    match = { class = ".*" },
+    opacity = "1.0 override 1.0 override",
 })
 
 hl.window_rule({
+    name = "opacity-editors-terminals",
+    match = {
+        class = "(?i)^(org\\.wezfurlong\\.wezterm|wezterm|code|code-oss|code-url-handler|code-oss-url-handler|vscodium|codium|kitty|Alacritty|foot|footclient|org\\.gnome\\.Terminal|gnome-terminal-server|konsole|org\\.kde\\.konsole|nvim|neovim|neovide|goneovim|emacs|Emacs|org\\.gnu\\.Emacs|kate|org\\.kde\\.kate|gedit|org\\.gnome\\.TextEditor|sublime_text|sublime-text)$",
+    },
+    opacity = "0.9 override 0.9 override",
+})
+
+-- Keep fullscreen windows opaque, including fullscreen terminals and editors.
+hl.window_rule({
     name = "fullscreen-no-opacity",
     match = { fullscreen = true },
-
-    opacity = 1,
+    opacity = "1.0 override 1.0 override",
 })
 
 -- Ignore maximize requests from apps.
