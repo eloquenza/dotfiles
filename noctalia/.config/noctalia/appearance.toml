@@ -42,3 +42,10 @@ margin_edge = 8
 margin_ends = 12
 capsule_padding = 4.0
 background_opacity = 0.0
+
+# More distinct floating notifications without changing the rest of the shell.
+[notification]
+background_opacity = 0.98
+border = true
+border_color = "primary"
+border_width = 1.5
