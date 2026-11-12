@@ -1,22 +1,25 @@
 /* Noctalia application roles: color states only; preserve Spotify layout. */
-:root, .encore-dark-theme, .encore-light-theme {
-  --spice-button: @@orange@@;
-  --spice-button-active: @@orange_bright@@;
-  --spice-rgb-button: @@orange_rgb@@;
-  --essential-bright-accent: @@orange@@;
-  --text-bright-accent: @@orange@@;
-  --background-bright-accent: @@orange@@;
-  --background-highlight: @@surface_container@@;
-  --text-base: @@terminal_foreground@@;
-  --text-subdued: @@on_surface@@;
+:root, .encore-dark-theme, .encore-light-theme,
+.encore-dark-theme .encore-base-set, .encore-light-theme .encore-base-set {
+  --spice-button: @@orange@@ !important;
+  --spice-button-active: @@orange_bright@@ !important;
+  --spice-rgb-button: @@orange_rgb@@ !important;
+  --essential-bright-accent: @@orange@@ !important;
+  --text-bright-accent: @@orange@@ !important;
+  --background-bright-accent: @@orange@@ !important;
+  --background-highlight: @@surface_container@@ !important;
+  --text-base: @@terminal_foreground@@ !important;
+  --text-subdued: @@on_surface@@ !important;
 }
-.encore-bright-accent-set {
-  --background-base: @@orange@@;
-  --background-highlight: @@orange_bright@@;
-  --background-press: @@orange@@;
-  --text-base: @@selection_fg@@;
-  --text-subdued: @@selection_fg@@;
-  --essential-base: @@selection_fg@@;
+.encore-bright-accent-set,
+.encore-dark-theme .encore-bright-accent-set,
+.encore-light-theme .encore-bright-accent-set {
+  --background-base: @@orange@@ !important;
+  --background-highlight: @@orange_bright@@ !important;
+  --background-press: @@orange@@ !important;
+  --text-base: @@selection_fg@@ !important;
+  --text-subdued: @@selection_fg@@ !important;
+  --essential-base: @@selection_fg@@ !important;
 }
 [data-testid="tracklist-row"]:hover,
 .main-trackList-trackListRow:hover {
@@ -26,11 +29,11 @@
 .main-trackList-trackListRow[aria-selected="true"] {
   background-color: @@selection_bg@@ !important;
   color: @@selection_fg@@ !important;
-  --text-base: @@selection_fg@@;
-  --text-subdued: @@selection_fg@@;
-  --text-bright-accent: @@selection_fg@@;
-  --essential-base: @@selection_fg@@;
-  --essential-subdued: @@selection_fg@@;
+  --text-base: @@selection_fg@@ !important;
+  --text-subdued: @@selection_fg@@ !important;
+  --text-bright-accent: @@selection_fg@@ !important;
+  --essential-base: @@selection_fg@@ !important;
+  --essential-subdued: @@selection_fg@@ !important;
 }
 [data-testid="tracklist-row"][aria-selected="true"] :is(a,span,div,button),
 .main-trackList-trackListRow[aria-selected="true"] :is(a,span,div,button) {
@@ -38,3 +41,14 @@
 }
 [data-testid="context-item-link"], a:hover { color: @@orange_bright@@; }
 ::selection { background: @@selection_bg@@; color: @@selection_fg@@; }
+
+/* Keep semantic feedback distinct from the orange interaction accent. */
+:root, .encore-dark-theme, .encore-light-theme,
+.encore-dark-theme .encore-base-set, .encore-light-theme .encore-base-set {
+  --text-positive: @@terminal_normal_green@@ !important;
+  --essential-positive: @@terminal_normal_green@@ !important;
+  --text-warning: @@terminal_normal_yellow@@ !important;
+  --essential-warning: @@terminal_normal_yellow@@ !important;
+  --text-negative: @@error@@ !important;
+  --essential-negative: @@error@@ !important;
+}
