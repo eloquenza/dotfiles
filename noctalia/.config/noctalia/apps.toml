@@ -66,3 +66,9 @@ enabled = false
 input_path = "templates/firefox-pywalfox.json"
 output_path = "~/.cache/wal/colors.json"
 post_action = "firefox-theme"
+
+[theme.templates.user.shared_bat]
+input_path = "templates/bat.tmTheme"
+output_path = "~/.config/bat/themes/Noctalia.tmTheme"
+post_hook = "bat cache --build"
+hook_async = false

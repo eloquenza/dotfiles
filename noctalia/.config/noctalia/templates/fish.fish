@@ -62,3 +62,6 @@ set -g tide_python_bg_color '{{colors.surface_container.default.hex_stripped}}'
 set -g tide_python_color '{{colors.terminal_normal_yellow.default.hex_stripped}}'
 set -g tide_os_bg_color '{{colors.surface_container.default.hex_stripped}}'
 set -g tide_os_color '{{colors.primary.default.hex_stripped}}'
+
+# fzf previews call bat, so use the same readable palette there.
+set -gx BAT_THEME Noctalia
