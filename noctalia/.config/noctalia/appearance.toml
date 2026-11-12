@@ -31,6 +31,8 @@ corner_radius_scale = 1.0
 [shell.panel]
 floating_offset = 12
 [bar.default]
+# Warm ivory stays readable over the wallpaper on a transparent bar.
+color = "#fbf3db"
 radius = 12
 radius_top_left = 12
 radius_top_right = 12
