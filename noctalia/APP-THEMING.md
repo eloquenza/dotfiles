@@ -56,3 +56,9 @@ is needed. The Pywalfox Firefox extension must be installed and enabled in each
 profile to be themed. `noctalia firefox-theme install` registers the native host;
 `noctalia firefox-theme update` pushes the generated palette to running hosts.
 Obsidian and icon themes are not changed by these integrations.
+
+Firefox integration is disabled by default after a readability comparison with
+its dedicated browser themes. Its template is retained for optional use, but
+Noctalia no longer generates/pushes Firefox colors. Disable Pywalfox in Firefox
+and reselect the preferred browser theme to clear an already-applied dynamic
+theme. The native host and installed extension are not removed.

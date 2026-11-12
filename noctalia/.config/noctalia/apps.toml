@@ -61,6 +61,8 @@ input_path = "templates/fastfetch.jsonc"
 output_path = "~/.config/fastfetch/config.jsonc"
 
 [theme.templates.user.shared_firefox]
+# Keep Firefox on its own theme; the reduced Pywalfox palette hurt readability.
+enabled = false
 input_path = "templates/firefox-pywalfox.json"
 output_path = "~/.cache/wal/colors.json"
 post_action = "firefox-theme"
