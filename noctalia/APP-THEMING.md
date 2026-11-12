@@ -48,8 +48,8 @@ Colors are session-local rather than universal; fzf replaces color arguments
 without accumulating copies or removing non-color options. New shells pick up
 updates; existing shells can source both generated files.
 
-Fastfetch had no user configuration; its generated palette-only config preserves
-the default module list. Edit `templates/fastfetch.jsonc` to customize modules.
+Fastfetch had no user configuration; its generated config explicitly includes
+the standard module list. Edit `templates/fastfetch.jsonc` to customize modules.
 
 Firefox uses Noctalia's built-in Pywalfox-compatible native host; no Python daemon
 is needed. The Pywalfox Firefox extension must be installed and enabled in each
@@ -62,3 +62,19 @@ its dedicated browser themes. Its template is retained for optional use, but
 Noctalia no longer generates/pushes Firefox colors. Disable Pywalfox in Firefox
 and reselect the preferred browser theme to clear an already-applied dynamic
 theme. The native host and installed extension are not removed.
+
+## Readability refinements
+
+Dark terminal foreground and selected text use warm ivory (#fbf3db). The shell
+UI palette's on-surface role stays separate. fzf gives its current row a stronger
+surface, selected rows cyan with dark text, matches yellow, its pointer cyan,
+and its multi-select marker magenta. Its usual Fish plugin layout defaults are
+supplied only when neither options nor an options file was already configured.
+fd color escapes are disabled only inside fzf file picking; ordinary listings
+are unchanged. bat previews use the generated Noctalia syntax theme.
+
+Fish suggestions/comments use the more readable body-neutral shade. Tide's
+success, failure, staged, dirty and conflicted states are mapped explicitly;
+its layout and unmentioned segment settings are preserved. Fastfetch explicitly
+lists standard modules: an existing config without `modules` produces an empty
+module list in the installed Fastfetch version.
