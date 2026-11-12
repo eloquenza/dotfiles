@@ -203,7 +203,7 @@ hl.config({
     cursor = {
         hide_on_key_press = false,
         inactive_timeout = 0,
-        no_hardware_cursors = 1,
+        no_hardware_cursors = 2,
         no_warps = true,
     },
 
