@@ -20,3 +20,19 @@ post_hook = "touch ~/.config/wezterm/wezterm.lua"
 [theme.templates.user.vscode_shared]
 input_path = "templates/vscode-theme.json"
 output_path = "~/.vscode/extensions/local.noctalia-selenized-1.0.0/theme.json"
+
+# Twelve-pixel compositor corners with a softly rounded floating bar.
+[shell]
+corner_radius_scale = 1.0
+[shell.panel]
+floating_offset = 12
+[bar.default]
+radius = 12
+radius_top_left = 12
+radius_top_right = 12
+radius_bottom_left = 12
+radius_bottom_right = 12
+margin_edge = 8
+margin_ends = 12
+capsule_padding = 4.0
+background_opacity = 0.88

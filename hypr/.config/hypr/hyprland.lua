@@ -215,7 +215,7 @@ hl.config({
 
     decoration = {
         dim_inactive = false,
-        rounding = 14,
+        rounding = 12,
 
         blur = {
             enabled = true,
@@ -251,8 +251,8 @@ hl.config({
         layout = "dwindle",
         resize_on_border = true,
         border_size = 2,
-        gaps_in = 5,
-        gaps_out = 10,
+        gaps_in = 6,
+        gaps_out = 12,
     },
 
     gestures = {},
