@@ -9,8 +9,8 @@ GTK imports are appended to local user stylesheets; existing symlink targets
 are preserved. Qt5ct/Qt6ct retain their widget styles and other preferences.
 KDE color sections merge into kdeglobals without replacing unrelated settings.
 
-Discord/Vesktop uses palette variables only, without downloaded CSS or layout
-changes. Betterbird uses palette-only CSS and the profile wiring adapted from
+Discord/Vesktop uses palette variables and targeted composer color selectors,
+without downloaded CSS or layout changes. Betterbird uses palette-only CSS and the profile wiring adapted from
 https://github.com/noctalia-dev/community-templates/tree/main/betterbird.
 Only profiles identified as Betterbird are touched.
 
@@ -66,9 +66,9 @@ theme. The native host and installed extension are not removed.
 ## Readability refinements
 
 Dark terminal foreground and selected text use warm ivory (#fbf3db). The shell
-UI palette's on-surface role stays separate. fzf gives its current row a stronger
-surface, selected rows cyan with dark text, matches yellow, its pointer cyan,
-and its multi-select marker magenta. Its usual Fish plugin layout defaults are
+UI palette's on-surface role stays separate. fzf gives its current row a near-black
+surface, selected rows orange with dark text, bold reversed orange match blocks,
+a cyan pointer, and a magenta multi-select marker. Its usual Fish plugin layout defaults are
 supplied only when neither options nor an options file was already configured.
 fd color escapes are disabled only inside fzf file picking; ordinary listings
 are unchanged. bat previews use the generated Noctalia syntax theme.
@@ -88,3 +88,33 @@ apply yet. Use the older stable Steam client or a Millennium build containing
 https://github.com/SteamClientHomebrew/Millennium/pull/949 (merged 2026-11-11).
 Verify the Millennium menu appears after restarting before troubleshooting
 Material/Matugen colors. The theme files and selections are already prepared.
+
+## Extended application roles
+
+Noctalia renders `templates/app-context.json` to
+`~/.local/state/noctalia/app-context.json`. Its synchronous post-hook
+`hooks/app-roles.py` merges the core colors with `roles/selenized.json` and renders
+`templates/apps/`. This adds named application roles (including Selenized orange)
+without repurposing Noctalia's shell palette. Native built-in template switches
+remain disabled; `shared_application_roles` is a user template registration.
+
+The hook writes only GTK3, Vesktop, Spotify and fzf theme outputs. Other connectors
+continue using their existing templates. It checks selection contrast, validates
+all substitutions before writing, and atomically replaces changed files. Spotify
+is reapplied without restart; a hash receipt allows failed applies to retry.
+`--context PATH --stage DIR` renders without changing live settings.
+
+- Vesktop: explicit composer surface, ivory text/placeholder, orange caret and
+  focus outline, plus readable orange/dark selections and button states.
+- Thunar: app-scoped orange selected-file background and dark text, including
+  unfocused selections. Other GTK3 applications retain their prior accent policy.
+- Spotify: orange Encore accents and selected rows with dark text, including
+  nested Encore scopes; green success, yellow warning and red failure stay distinct.
+- fzf: orange search matches, bright orange focused matches, dark focus surface,
+  magenta multi-select markers and cyan pointer. Yellow remains a warning role.
+
+The dark selection pair is `#ed8649` / `#181818` (6.85:1 contrast). Dark and light
+rendering, actual GTK3 widget selection colors, and fzf option parsing were checked.
+Running app visuals still need review: reload Vesktop/Spotify and fully quit/reopen
+Thunar if their previous styles are cached. Existing Fish sessions can run
+`source ~/.config/fzf/themes/noctalia.fish`.
