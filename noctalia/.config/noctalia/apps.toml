@@ -55,3 +55,7 @@ output_path = "~/.config/fzf/themes/noctalia.fish"
 [theme.templates.user.shared_fish]
 input_path = "templates/fish.fish"
 output_path = "~/.config/fish/themes/noctalia.fish"
+
+[theme.templates.user.shared_fastfetch]
+input_path = "templates/fastfetch.jsonc"
+output_path = "~/.config/fastfetch/config.jsonc"
