@@ -33,3 +33,9 @@ input_path = "templates/spotify.ini"
 output_path = "~/.config/spicetify/Themes/Noctalia/color.ini"
 post_hook = "bash ~/.config/noctalia/hooks/spotify.sh"
 hook_async = false
+
+[theme.templates.user.shared_betterbird]
+input_path = "templates/betterbird.css"
+output_path = "~/.cache/noctalia/betterbird/noctalia.css"
+post_hook = "bash ~/.config/noctalia/hooks/betterbird.sh"
+hook_async = false
