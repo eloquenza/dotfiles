@@ -56,7 +56,7 @@ config.use_fancy_tab_bar = false
 config.adjust_window_size_when_changing_font_size = false
 
 if is_linux then
-    config.color_scheme = 'Selenized Dark (Gogh)'
+    config.color_scheme = "Noctalia"
     config.font = wezterm.font("Fira Code Nerd Font", { weight = 450 })
     config.font_size = 14.0
 

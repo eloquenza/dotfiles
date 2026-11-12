@@ -2,7 +2,9 @@
 --------------------------------------------------------------------------------
 -- VARIABLES
 --------------------------------------------------------------------------------
-require("colors")
+-- Reload Noctalia's generated palette on each compositor reload.
+local palette = loadfile(os.getenv("HOME") .. "/.local/state/noctalia/hypr-colors.lua")
+if palette then palette() else dofile(os.getenv("HOME") .. "/.config/hypr/colors.lua") end
 
 local w1 = { id = 1, name = "primary" }
 local w2 = { id = 2, name = "browser" }

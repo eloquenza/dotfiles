@@ -1,0 +1,21 @@
+{
+  "name": "noctalia-selenized",
+  "publisher": "local",
+  "version": "1.0.0",
+  "displayName": "Noctalia Selenized",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Noctalia Selenized",
+        "uiTheme": "vs-dark",
+        "path": "./theme.json"
+      }
+    ]
+  }
+}

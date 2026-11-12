@@ -1,0 +1,22 @@
+# Noctalia is the palette source for the shell, compositor, terminal and editor.
+[theme]
+source = "custom"
+custom_palette = "Selenized"
+mode = "dark"
+shell_mode = "follow"
+pure_black_dark = false
+sync_color_scheme = true
+
+[theme.templates.user.hyprland_lua]
+input_path = "templates/hypr-colors.lua"
+output_path = "~/.local/state/noctalia/hypr-colors.lua"
+post_hook = "hyprctl reload"
+
+[theme.templates.user.wezterm_shared]
+input_path = "templates/wezterm.toml"
+output_path = "~/.config/wezterm/colors/Noctalia.toml"
+post_hook = "touch ~/.config/wezterm/wezterm.lua"
+
+[theme.templates.user.vscode_shared]
+input_path = "templates/vscode-theme.json"
+output_path = "~/.vscode/extensions/local.noctalia-selenized-1.0.0/theme.json"
