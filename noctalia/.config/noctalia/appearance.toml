@@ -39,4 +39,4 @@ radius_bottom_right = 12
 margin_edge = 8
 margin_ends = 12
 capsule_padding = 4.0
-background_opacity = 0.88
+background_opacity = 0.0
