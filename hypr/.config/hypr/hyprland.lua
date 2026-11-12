@@ -577,6 +577,15 @@ hl.window_rule({
     workspace = w1.id,
 })
 
+--- workspace w2 = browser
+hl.window_rule({
+    name = "workspace-2",
+    match = {
+        class = "^(.*firefox.*)$",
+    },
+    workspace = w2.id,
+})
+
 --- workspace w3 = irl-social
 hl.window_rule({
     name = "workspace-3",
