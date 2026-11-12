@@ -1,0 +1,25 @@
+# App palette integrations only; shell appearance lives in appearance.toml.
+
+[theme.templates.user.shared_gtk3]
+input_path = "templates/gtk3.css"
+output_path = "~/.config/gtk-3.0/noctalia.css"
+post_hook = "python3 ~/.config/noctalia/hooks/system-palette.py"
+hook_async = false
+
+[theme.templates.user.shared_gtk4]
+input_path = "templates/gtk4.css"
+output_path = "~/.config/gtk-4.0/noctalia.css"
+post_hook = "python3 ~/.config/noctalia/hooks/system-palette.py"
+hook_async = false
+
+[theme.templates.user.shared_qt]
+input_path = "templates/qt.conf"
+output_path = ["~/.config/qt5ct/colors/noctalia.conf", "~/.config/qt6ct/colors/noctalia.conf"]
+post_hook = "python3 ~/.config/noctalia/hooks/system-palette.py"
+hook_async = false
+
+[theme.templates.user.shared_kde]
+input_path = "templates/kde.colors"
+output_path = "~/.local/share/color-schemes/noctalia.colors"
+post_hook = "python3 ~/.config/noctalia/hooks/system-palette.py"
+hook_async = false
