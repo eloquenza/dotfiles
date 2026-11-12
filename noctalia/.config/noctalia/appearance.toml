@@ -25,6 +25,11 @@ post_hook = "touch ~/.config/wezterm/wezterm.lua"
 input_path = "templates/vscode-theme.json"
 output_path = "~/.vscode/extensions/local.noctalia-selenized-1.0.0/theme.json"
 
+[theme.templates.user.kitty_shared]
+input_path = "templates/kitty.conf"
+output_path = "~/.config/kitty/noctalia.conf"
+post_hook = "pkill -USR1 -x kitty || true"
+
 # Twelve-pixel compositor corners with a softly rounded floating bar.
 [shell]
 corner_radius_scale = 1.0
