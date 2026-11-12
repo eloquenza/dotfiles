@@ -7,7 +7,7 @@ if not string match -qr '\S' -- "$_noctalia_fzf_base"; and not set -q FZF_DEFAUL
     # Also restore defaults when reloading an older color-only generated setup.
     set _noctalia_fzf_base '--cycle --layout=reverse --border --height=90% --preview-window=wrap --marker="*"'
 end
-set -gx FZF_DEFAULT_OPTS "$_noctalia_fzf_base --color=bg:@@surface@@,bg+:@@outline_variant@@,fg:@@terminal_foreground@@,fg+:@@terminal_foreground@@,hl:@@terminal_normal_yellow@@,hl+:@@terminal_bright_yellow@@,spinner:@@secondary@@,header:@@on_surface@@,info:@@on_surface@@,pointer:@@primary@@,marker:@@terminal_normal_magenta@@,prompt:@@primary@@,border:@@terminal_normal_white@@,label:@@on_surface@@,selected-bg:@@primary@@,selected-fg:@@on_primary@@,selected-hl:@@on_primary@@,gutter:@@surface@@,preview-bg:@@surface@@,preview-fg:@@terminal_foreground@@,preview-border:@@terminal_normal_white@@"
+set -gx FZF_DEFAULT_OPTS "$_noctalia_fzf_base --color=bg:@@surface@@,bg+:@@focus_surface@@,fg:@@terminal_foreground@@,fg+:@@terminal_foreground@@:bold,hl:@@match@@:bold:reverse,hl+:@@match_focus@@:bold:reverse,spinner:@@secondary@@,header:@@on_surface@@,info:@@on_surface@@,pointer:@@primary@@,marker:@@terminal_normal_magenta@@,prompt:@@primary@@,border:@@terminal_normal_white@@,label:@@on_surface@@,selected-bg:@@selection_bg@@,selected-fg:@@selection_fg@@,selected-hl:@@selection_fg@@:bold:underline,gutter:@@surface@@,preview-bg:@@surface@@,preview-fg:@@terminal_foreground@@,preview-border:@@terminal_normal_white@@"
 # fd's embedded ANSI file colors otherwise override neutral result text.
 # This affects only the fzf file picker, not normal directory listings.
 if not contains -- --color=never $fzf_fd_opts
