@@ -577,15 +577,6 @@ hl.window_rule({
     workspace = w1.id,
 })
 
---- workspace w2 = browser
-hl.window_rule({
-    name = "workspace-2",
-    match = {
-        class = "^(.*firefox.*)$",
-    },
-    workspace = w2.id,
-})
-
 --- workspace w3 = irl-social
 hl.window_rule({
     name = "workspace-3",
@@ -740,7 +731,14 @@ hl.on("hyprland.start", function ()
     -- hl.exec_cmd("uwsm app -- qs -c noctalia-shell")
     hl.exec_cmd("uwsm app -- noctalia --daemon")
 
-    -- workspace 2: browser
+    -- Place only the first Firefox window opened at session startup.
+    -- Remove the listener so later windows use the normal workspace behavior.
+    local startup_browser
+    startup_browser = hl.on("window.open", function(window)
+        if not window.class:match("firefox") then return end
+        startup_browser:remove()
+        hl.dispatch(hl.dsp.window.move({ workspace = w2.id, window = window }))
+    end)
     hl.exec_cmd("uwsm app -- firefox-nightly")
     -- workspace 3: social
     hl.exec_cmd("uwsm app -- vesktop --enable-features=WaylandWindowDecorations --ozone-platform-hint=auto")
