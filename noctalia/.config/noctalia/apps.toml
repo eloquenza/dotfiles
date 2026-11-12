@@ -39,3 +39,7 @@ input_path = "templates/betterbird.css"
 output_path = "~/.cache/noctalia/betterbird/noctalia.css"
 post_hook = "bash ~/.config/noctalia/hooks/betterbird.sh"
 hook_async = false
+
+[theme.templates.user.shared_steam]
+input_path = "templates/steam.css"
+output_path = "~/.local/share/Steam/millennium/themes/Material-Theme/css/main/colors/matugen.css"
