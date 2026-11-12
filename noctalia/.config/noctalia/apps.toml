@@ -43,3 +43,7 @@ hook_async = false
 [theme.templates.user.shared_steam]
 input_path = "templates/steam.css"
 output_path = "~/.local/share/Steam/millennium/themes/Material-Theme/css/main/colors/matugen.css"
+
+[theme.templates.user.shared_neovim]
+input_path = "templates/neovim.lua"
+output_path = "~/.config/nvim/colors/noctalia.lua"
