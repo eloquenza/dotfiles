@@ -1,3 +1,7 @@
+# Preserve the predefined palette rather than remapping it for high contrast.
+[accessibility]
+high_contrast = false
+
 # Noctalia is the palette source for the shell, compositor, terminal and editor.
 [theme]
 source = "custom"
