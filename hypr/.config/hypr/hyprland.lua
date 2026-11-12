@@ -40,9 +40,7 @@ hl.env("GDK_BACKEND", "wayland,x11,*")
 
 hl.env("SDL_VIDEODRIVER", "wayland")
 
-hl.env("GTK_SCALE", "1.5")
-hl.env("QT_SCREEN_SCALE_FACTORS", "1.5;1")
-hl.env("QT_AUTO_SCREEN_SCALE_FACTOR", "1")
+-- Let native Wayland applications follow the monitor scale.
 hl.env("QT_QPA_PLATFORM", "wayland;xcb")
 hl.env("QT_WAYLAND_DECORATION", "adwaita")
 
