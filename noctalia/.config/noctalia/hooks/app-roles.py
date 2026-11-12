@@ -26,6 +26,8 @@ def luminance(value):
 a,b=sorted([luminance(colors['selection_bg']),luminance(colors['selection_fg'])])
 if (b+.05)/(a+.05)<4.5:raise ValueError('Selected text contrast is too low')
 routes={
+ 'qt.conf':['.config/qt5ct/colors/noctalia.conf','.config/qt6ct/colors/noctalia.conf'],
+ 'kde.colors':['.local/share/color-schemes/noctalia.colors'],
  'gtk3.css':['.config/gtk-3.0/noctalia.css'],
  'gtk4.css':['.config/gtk-4.0/noctalia.css'],
  'discord.theme.css':['.config/vesktop/themes/noctalia.theme.css','.config/Vencord/themes/noctalia.theme.css'],

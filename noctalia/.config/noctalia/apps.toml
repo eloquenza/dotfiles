@@ -1,47 +1,5 @@
 # App palette integrations only; shell appearance lives in appearance.toml.
 
-[theme.templates.user.shared_gtk3]
-# Rendered together by shared_application_roles to keep paired colors consistent.
-enabled = false
-input_path = "templates/gtk3.css"
-output_path = "~/.config/gtk-3.0/noctalia.css"
-post_hook = "python3 ~/.config/noctalia/hooks/system-palette.py"
-hook_async = false
-
-[theme.templates.user.shared_gtk4]
-# Rendered together by shared_application_roles to keep paired colors consistent.
-enabled = false
-input_path = "templates/gtk4.css"
-output_path = "~/.config/gtk-4.0/noctalia.css"
-post_hook = "python3 ~/.config/noctalia/hooks/system-palette.py"
-hook_async = false
-
-[theme.templates.user.shared_qt]
-input_path = "templates/qt.conf"
-output_path = ["~/.config/qt5ct/colors/noctalia.conf", "~/.config/qt6ct/colors/noctalia.conf"]
-post_hook = "python3 ~/.config/noctalia/hooks/system-palette.py"
-hook_async = false
-
-[theme.templates.user.shared_kde]
-input_path = "templates/kde.colors"
-output_path = "~/.local/share/color-schemes/noctalia.colors"
-post_hook = "python3 ~/.config/noctalia/hooks/system-palette.py"
-hook_async = false
-
-[theme.templates.user.shared_discord]
-# Rendered together by shared_application_roles to keep paired colors consistent.
-enabled = false
-input_path = "templates/discord.theme.css"
-output_path = ["~/.config/vesktop/themes/noctalia.theme.css", "~/.config/Vencord/themes/noctalia.theme.css"]
-
-[theme.templates.user.shared_spotify]
-# Rendered together by shared_application_roles to keep paired colors consistent.
-enabled = false
-input_path = "templates/spotify.ini"
-output_path = "~/.config/spicetify/Themes/Noctalia/color.ini"
-post_hook = "bash ~/.config/noctalia/hooks/spotify.sh"
-hook_async = false
-
 [theme.templates.user.shared_betterbird]
 input_path = "templates/betterbird.css"
 output_path = "~/.cache/noctalia/betterbird/noctalia.css"
@@ -55,12 +13,6 @@ output_path = "~/.local/share/Steam/millennium/themes/Material-Theme/css/main/co
 [theme.templates.user.shared_neovim]
 input_path = "templates/neovim.lua"
 output_path = "~/.config/nvim/colors/noctalia.lua"
-
-[theme.templates.user.shared_fzf]
-# Rendered together by shared_application_roles to keep paired colors consistent.
-enabled = false
-input_path = "templates/fzf.fish"
-output_path = "~/.config/fzf/themes/noctalia.fish"
 
 [theme.templates.user.shared_fish]
 input_path = "templates/fish.fish"

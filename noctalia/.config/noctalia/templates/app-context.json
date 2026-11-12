@@ -20,5 +20,6 @@
   "terminal_bright_yellow": "{{colors.terminal_bright_yellow.default.hex}}",
   "terminal_bright_red": "{{colors.terminal_bright_red.default.hex}}",
   "terminal_normal_cyan": "{{colors.terminal_normal_cyan.default.hex}}",
-  "terminal_normal_blue": "{{colors.terminal_normal_blue.default.hex}}"
+  "terminal_normal_blue": "{{colors.terminal_normal_blue.default.hex}}",
+  "on_error": "{{colors.on_error.default.hex}}"
 }
