@@ -31,3 +31,12 @@ use `:colorscheme noctalia` to load the generated colors.
 Close and reopen GTK/Qt/KDE applications, Betterbird, and Discord/Vesktop to
 ensure all styles reload. Noctalia's template hooks update files on later
 palette changes. App restarts are deliberately left to the user.
+
+The installed Millennium beta is configured in both its legacy `themes.json`
+and current `config.json` formats; current versions migrate and remove the legacy
+file on startup. The legacy Steam skin directory links to the new theme directory.
+
+Templates and hooks adapted from Noctalia community templates were reviewed at
+revision fdb6e95e359c8f02f1fd247148b214bc130c4874. Notification-only changes are
+an accent outline and a 0.98-opacity surface: the installed shell does not expose
+an independent notification shadow, and global shell shadows were left alone.
