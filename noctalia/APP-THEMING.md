@@ -40,3 +40,19 @@ Templates and hooks adapted from Noctalia community templates were reviewed at
 revision fdb6e95e359c8f02f1fd247148b214bc130c4874. Notification-only changes are
 an accent outline and a 0.98-opacity surface: the installed shell does not expose
 an independent notification shadow, and global shell shadows were left alone.
+
+## Shell tools and Firefox
+
+Fish sources generated shell and fzf colors after the distribution config.
+Colors are session-local rather than universal; fzf replaces color arguments
+without accumulating copies or removing non-color options. New shells pick up
+updates; existing shells can source both generated files.
+
+Fastfetch had no user configuration; its generated palette-only config preserves
+the default module list. Edit `templates/fastfetch.jsonc` to customize modules.
+
+Firefox uses Noctalia's built-in Pywalfox-compatible native host; no Python daemon
+is needed. The Pywalfox Firefox extension must be installed and enabled in each
+profile to be themed. `noctalia firefox-theme install` registers the native host;
+`noctalia firefox-theme update` pushes the generated palette to running hosts.
+Obsidian and icon themes are not changed by these integrations.
