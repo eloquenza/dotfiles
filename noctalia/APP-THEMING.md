@@ -78,3 +78,13 @@ success, failure, staged, dirty and conflicted states are mapped explicitly;
 its layout and unmentioned segment settings are preserved. Fastfetch explicitly
 lists standard modules: an existing config without `modules` produces an empty
 module list in the installed Fastfetch version.
+
+## SteamRT3 compatibility blocker
+
+On 2026-11-12, Steam beta runs from `steamrt64/steam`, while the installed
+`millennium 3.6.3_beta.1-1` package contains only the older bootstrap libraries.
+Millennium is absent from the running client's loaded libraries, so no skin can
+apply yet. Use the older stable Steam client or a Millennium build containing
+https://github.com/SteamClientHomebrew/Millennium/pull/949 (merged 2026-11-11).
+Verify the Millennium menu appears after restarting before troubleshooting
+Material/Matugen colors. The theme files and selections are already prepared.
