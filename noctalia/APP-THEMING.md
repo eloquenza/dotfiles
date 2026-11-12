@@ -107,7 +107,10 @@ is reapplied without restart; a hash receipt allows failed applies to retry.
 - Vesktop: explicit composer surface, ivory text/placeholder, orange caret and
   focus outline, plus readable orange/dark selections and button states.
 - Thunar: app-scoped orange selected-file background and dark text, including
-  unfocused selections. Other GTK3 applications retain their prior accent policy.
+  unfocused selections. Thunar’s file renderers read the legacy GTK3 named
+  selection tokens directly, so those tokens also use orange/dark; other GTK3
+  applications using these tokens inherit that selection pair. The generic
+  GTK3 accent stays unchanged.
 - Spotify: orange Encore accents and selected rows with dark text, including
   nested Encore scopes; green success, yellow warning and red failure stay distinct.
 - fzf: orange search matches, bright orange focused matches, dark focus surface,

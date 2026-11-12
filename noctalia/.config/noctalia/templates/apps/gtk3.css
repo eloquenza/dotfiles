@@ -46,17 +46,18 @@
 @define-color secondary_sidebar_bg_color @@surface@@;
 @define-color secondary_sidebar_fg_color @@on_surface@@;
 
+/* Legacy named selection colors are also read directly by Thunar renderers. */
 /* Focused selection states */
-@define-color theme_selected_bg_color @accent_bg_color;
-@define-color theme_selected_fg_color @accent_fg_color;
+@define-color theme_selected_bg_color @@selection_bg@@;
+@define-color theme_selected_fg_color @@selection_fg@@;
 
 /* Backdrop/unfocused states */
 @define-color theme_unfocused_fg_color @window_fg_color;
 @define-color theme_unfocused_text_color @view_fg_color;
 @define-color theme_unfocused_bg_color @window_bg_color;
 @define-color theme_unfocused_base_color @window_bg_color;
-@define-color theme_unfocused_selected_bg_color @accent_bg_color;
-@define-color theme_unfocused_selected_fg_color @accent_fg_color;
+@define-color theme_unfocused_selected_bg_color @@selection_bg@@;
+@define-color theme_unfocused_selected_fg_color @@selection_fg@@;
 
 /* Thunar selections: explicit background and foreground, including backdrop labels. */
 window.thunar .view:selected, window.thunar .view:selected:focus,
