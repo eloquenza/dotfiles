@@ -23,3 +23,7 @@ input_path = "templates/kde.colors"
 output_path = "~/.local/share/color-schemes/noctalia.colors"
 post_hook = "python3 ~/.config/noctalia/hooks/system-palette.py"
 hook_async = false
+
+[theme.templates.user.shared_discord]
+input_path = "templates/discord.theme.css"
+output_path = ["~/.config/vesktop/themes/noctalia.theme.css", "~/.config/Vencord/themes/noctalia.theme.css"]
