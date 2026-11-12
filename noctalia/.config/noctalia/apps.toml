@@ -1,12 +1,16 @@
 # App palette integrations only; shell appearance lives in appearance.toml.
 
 [theme.templates.user.shared_gtk3]
+# Rendered together by shared_application_roles to keep paired colors consistent.
+enabled = false
 input_path = "templates/gtk3.css"
 output_path = "~/.config/gtk-3.0/noctalia.css"
 post_hook = "python3 ~/.config/noctalia/hooks/system-palette.py"
 hook_async = false
 
 [theme.templates.user.shared_gtk4]
+# Rendered together by shared_application_roles to keep paired colors consistent.
+enabled = false
 input_path = "templates/gtk4.css"
 output_path = "~/.config/gtk-4.0/noctalia.css"
 post_hook = "python3 ~/.config/noctalia/hooks/system-palette.py"
@@ -25,10 +29,14 @@ post_hook = "python3 ~/.config/noctalia/hooks/system-palette.py"
 hook_async = false
 
 [theme.templates.user.shared_discord]
+# Rendered together by shared_application_roles to keep paired colors consistent.
+enabled = false
 input_path = "templates/discord.theme.css"
 output_path = ["~/.config/vesktop/themes/noctalia.theme.css", "~/.config/Vencord/themes/noctalia.theme.css"]
 
 [theme.templates.user.shared_spotify]
+# Rendered together by shared_application_roles to keep paired colors consistent.
+enabled = false
 input_path = "templates/spotify.ini"
 output_path = "~/.config/spicetify/Themes/Noctalia/color.ini"
 post_hook = "bash ~/.config/noctalia/hooks/spotify.sh"
@@ -49,6 +57,8 @@ input_path = "templates/neovim.lua"
 output_path = "~/.config/nvim/colors/noctalia.lua"
 
 [theme.templates.user.shared_fzf]
+# Rendered together by shared_application_roles to keep paired colors consistent.
+enabled = false
 input_path = "templates/fzf.fish"
 output_path = "~/.config/fzf/themes/noctalia.fish"
 
@@ -71,4 +81,10 @@ post_action = "firefox-theme"
 input_path = "templates/bat.tmTheme"
 output_path = "~/.config/bat/themes/Noctalia.tmTheme"
 post_hook = "bat cache --build"
+hook_async = false
+
+[theme.templates.user.shared_application_roles]
+input_path = "templates/app-context.json"
+output_path = "~/.local/state/noctalia/app-context.json"
+post_hook = "python3 ~/.config/noctalia/hooks/app-roles.py"
 hook_async = false

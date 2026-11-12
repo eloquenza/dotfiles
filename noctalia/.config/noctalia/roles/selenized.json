@@ -1,0 +1,30 @@
+{
+  "dark": {
+    "orange": "#ed8649",
+    "orange_bright": "#fd9456",
+    "violet_bright": "#bd96fa",
+    "selection_bg": "orange",
+    "selection_fg": "#181818",
+    "match": "orange",
+    "match_focus": "orange_bright",
+    "focus_surface": "#181818",
+    "input_bg": "surface_container",
+    "input_text": "terminal_foreground",
+    "link": "orange",
+    "focus_border": "orange"
+  },
+  "light": {
+    "orange": "#c25d1e",
+    "orange_bright": "#bc5819",
+    "violet_bright": "#825dc0",
+    "selection_bg": "orange",
+    "selection_fg": "#000000",
+    "match": "orange",
+    "match_focus": "orange_bright",
+    "focus_surface": "surface_container",
+    "input_bg": "surface_container",
+    "input_text": "terminal_foreground",
+    "link": "orange",
+    "focus_border": "orange"
+  }
+}

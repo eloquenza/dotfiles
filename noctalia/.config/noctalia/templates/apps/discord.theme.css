@@ -1,0 +1,42 @@
+/**
+ * @name Noctalia Selenized
+ * @description Shared Noctalia palette; native Discord layout.
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-light {
+  --background-primary: @@surface@@ !important;
+  --background-secondary: @@surface_container@@ !important;
+  --background-secondary-alt: @@surface@@ !important;
+  --background-tertiary: @@surface@@ !important;
+  --background-floating: @@surface_container@@ !important;
+  --background-base-lowest: @@surface@@ !important;
+  --background-base-lower: @@surface_container@@ !important;
+  --background-base-low: @@surface_container@@ !important;
+  --background-surface-high: @@surface_container@@ !important;
+  --background-surface-higher: @@surface_container@@ !important;
+  --background-surface-highest: @@outline_variant@@ !important;
+  --background-mod-subtle: @@surface_container@@ !important;
+  --text-normal: @@on_surface@@ !important;
+  --text-primary: @@on_surface@@ !important;
+  --text-default: @@on_surface@@ !important;
+  --text-muted: @@terminal_normal_white@@ !important;
+  --header-primary: @@on_surface@@ !important;
+  --header-secondary: @@on_surface_variant@@ !important;
+  --interactive-normal: @@on_surface_variant@@ !important;
+  --interactive-active: @@primary@@ !important;
+  --channels-default: @@on_surface_variant@@ !important;
+  --channel-icon: @@on_surface_variant@@ !important;
+  --brand-500: @@primary@@ !important;
+  --brand-560: @@primary@@ !important;
+  --brand-experiment: @@primary@@ !important;
+  --text-link: @@primary@@ !important;
+  --button-filled-brand-background: @@primary@@ !important;
+  --button-filled-brand-text: @@on_primary@@ !important;
+  --background-mentioned: @@surface_container@@ !important;
+  --background-message-hover: @@surface_container@@ !important;
+  --scrollbar-auto-thumb: @@outline_variant@@ !important;
+  --scrollbar-auto-track: @@surface@@ !important;
+  --channeltextarea-background: @@surface_container@@ !important;
+  --input-background: @@surface@@ !important;
+  --background-accent: @@primary@@ !important;
+}
