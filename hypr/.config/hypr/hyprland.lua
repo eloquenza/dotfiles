@@ -244,13 +244,13 @@ hl.config({
 
     general = {
         col = {
-            active_border = "rgb(" .. border_active .. ")",
+            active_border = "rgb(" .. primary .. ") rgb(" .. secondary .. ") 45deg",
             inactive_border = "rgb(" .. border_inactive .. ")",
         },
         allow_tearing = true,
         layout = "dwindle",
         resize_on_border = true,
-        border_size = 3,
+        border_size = 2,
         gaps_in = 5,
         gaps_out = 10,
     },
@@ -349,6 +349,14 @@ hl.animation({
     speed = 5,
     bezier = "wind",
     style = "slide"
+})
+-- Animate the gradient once on activation, without a continuous render loop.
+hl.animation({
+    leaf = "borderangle",
+    enabled = true,
+    speed = 5,
+    bezier = "liner",
+    style = "once",
 })
 hl.animation({
     leaf = "border",
