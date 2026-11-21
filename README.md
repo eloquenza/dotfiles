@@ -1,55 +1,44 @@
 # dotfiles
 
-precious dotfiles!
+Personal CachyOS configuration with a Hyprland/Noctalia daily desktop and an
+intentional i3/X11 fallback. i3 is retained for sessions that need X11.
 
-![](screenshots/example.png)
+| Area | Configuration |
+| --- | --- |
+| Daily desktop | `hypr/`, `noctalia/` |
+| X11 fallback | `i3/`, `polybar/`, `dunst/`, `rofi/`, `redshift/`, `picom/` |
+| Terminal | `wezterm/`; `kitty/` is an alternate |
+| Shell | `fish/`; `shell/` preserves the plain Bash fallback |
+| Editor | `nvim/.config/nvim/init.lua` with generated Noctalia colors |
+| Optional multiplexer | `tmux/`, using a native status bar |
+| Experimental compositor | `umbriel/` |
+| System setup | `etc/`, `cpu/`, `NetworkManager/`, `systemd/`, `pacman/` |
 
-## intro
+## Installation
 
-Loved `KDE Plasma`, loved `i3`.
-Used both combined, not completely fallen for `i3`.
+There is no repository-wide installer. Directory layouts are mixed: some are
+home-relative packages, some contain system files, and older entries require
+explicit placement. Follow each package's notes rather than applying all
+packages indiscriminately.
 
-I swapped around a lot, but a few [r/unixporn] links motivated me to try out a combination of `KDE` & `i3`, most notable:
-* [KDE + i3 - A match made in heaven]
-* [KDE + bspwm] (different window manager, but still)
+- Link home-relative `.config/` entries into the corresponding home paths.
+- Install system files under their matching `/etc/` paths after reviewing
+  machine-specific boot identifiers, hardware rules, and repository choices.
+- Follow the [i3 fallback guide](i3/README.md) for X11 placement and dependencies.
+- Follow the [Noctalia setup](noctalia/README.md) and
+  [application theming notes](noctalia/APP-THEMING.md) for generated themes.
+- See [package inventories](pacman/PACKAGES.md), [service inventory](systemd/README.md),
+  [CPU policy](cpu/README.md), and [boot configuration](etc/README.md).
+- See [VS Code profiles](vscode/README.md), [Spotify integration](spicetify/README.md),
+  and [optional tmux](tmux/README.md) for their separate setup steps.
 
-I always loved tilting window managers. `KDE Plasma` and its corresponding window manager `kwin` is not bad, but I wanted to improve my productivity and use my screen estate more efficiently. While I could have done this too with a window tiler like [QuickTile] (see
-[ArchWiki - List of applications#Window_tilers] for more), I preferred changing the window manager.
-After getting used to the workflow, I felt that I don't really need the KDE environment. So I have thrown it out.
+Generated themes, credentials, package caches, and runtime session state do not
+belong in configuration packages. Historical audit records remain in `audit/`;
+read their dates and scope before treating observations as current.
 
-Now I am only using [i3-gaps].
-With [polybar] as panel.
+## History
 
-## setup
-
-* Window manager: [i3-gaps]
-* System panel: [polybar]
-* Compositor: `compton`
-* Notification daemon: [dunst]
-* Font: `Fira Sans/Code`
-* Program launcher: `rofi`
-* Terminal emulator: `urxvt`
-* Shell: `bash`
-* Text editor: `neovim`
-* Browser: `firefox-nightly`
-
-## special thanks
-
-I would like to thank [mohabaks] for his incredible i3 config, which I modified slightly. Check out his post at reddit: [i3gaps-solarized].
-
-[r/unixporn]: https://www.reddit.com/r/unixporn
-
-[KDE + i3 - A match made in heaven]: https://www.reddit.com/r/unixporn/comments/64mihc/i3_kde_plasma_a_match_made_in_heaven/
-[KDE + bspwm]: https://www.reddit.com/r/unixporn/comments/69ei5f/kdebspwm_best_of_both_worlds/
-
-[i3-gaps]: https://github.com/Airblader/i3
-[i3-kde]: https://github.com/sLite/i3
-[QuickTile]: http://ssokolow.com/quicktile/
-
-[mohabaks]: https://github.com/mohabaks
-[i3gaps-solarized]: https://www.reddit.com/r/unixporn/comments/5yhe1h/i3gaps_solarized/
-
-[ArchWiki - List of applications#Window_tilers]: https://wiki.archlinux.org/index.php/list_of_applications#Window_tilers
-
-[polybar]: https://github.com/jaagr/polybar
-[dunst]: https://github.com/dunst-project/dunst
+The desktop began with KDE Plasma and i3, later became a standalone i3/Polybar
+setup, and now uses Hyprland/Noctalia. The i3 configuration was originally
+inspired by [mohabaks' i3gaps-solarized setup](https://www.reddit.com/r/unixporn/comments/5yhe1h/i3gaps_solarized/).
+The screenshot in `screenshots/example.png` documents that earlier desktop.

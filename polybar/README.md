@@ -30,4 +30,4 @@ See the [OpenWeather API reference](https://openweathermap.org/api/current).
 
 The volume helper uses pactl against the current default sink, compatible with
 pipewire-pulse. It keeps two-percent steps and the previous 200% upper bound;
-no pacmd, fixed sink index, or KDE OSD service is required. 
+no pacmd, fixed sink index, or KDE OSD service is required.
