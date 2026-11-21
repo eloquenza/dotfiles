@@ -258,9 +258,8 @@ bindsym $mod+Shift+slash mark --add "swapee"; mode "swap"
 ###########################################################################################
 
 # start a terminal
-bindsym $mod+Shift+Return exec urxvt -e bash -c "tmux new-session"
-bindsym $mod+Return exec wezterm
-# bindsym $mod+Return exec urxvt -e bash -c "tmux -q has-session -t $USER@$HOSTNAME && exec tmux attach-session -d -t $USER@$HOSTNAME || exec tmux new-session -n$USER -s$USER@$HOSTNAME"
+bindsym $mod+Shift+Return exec wezterm start --always-new-process
+bindsym $mod+Return exec wezterm start
 
 # kill focused window
 bindsym $mod+Shift+q kill
@@ -363,6 +362,5 @@ exec --no-startup-id sh "$HOME/.config/i3/autostart.sh"
 # there explicitly
 exec --no-startup-id i3-msg 'workspace $w2; exec firefox-nightly; workspace $w1'
 
-# auto start urxvt, but it should not be permanently assigned to a workspace, move it
-# there explicitly
-exec --no-startup-id i3-msg 'workspace $w1; exec urxvt -e bash -c "tmux new-session -n $USER -s $USER@$HOSTNAME'
+# Start the terminal on the primary workspace.
+exec --no-startup-id i3-msg 'workspace $w1; exec wezterm start'

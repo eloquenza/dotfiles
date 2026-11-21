@@ -6,28 +6,6 @@ Xft.autohint: false
 Xft.hintstyle: hintslight
 Xft.lcdfilter: lcddefault
 
-! do not scroll with output
-URxvt*scrollTtyOutput: false
-
-! scroll in relation to buffer (with mouse scroll or Shift+Page Up)
-URxvt*scrollWithBuffer: true
-URxvt*terminalName: rxvt-unicode-256color
-! scroll back to the bottom on keypress
-URxvt*scrollTtyKeypress: true
-
-URxvt.scrollBar: false
-URxvt.borderless: true
-URxvt.internalBorder: 0
-URxvt.externalBorder: 0
-
-/* fonts */
-URxvt.font:           xft:Fira Code:bold:pixelsize=14:hinting=true,xft:Symbola
-URxvt.italicFont:     xft:Fira Code:italic:pixelsize=14:hinting=true,xft:Symbola
-URxvt.boldFont:       xft:Fira Code:bold:pixelsize=14:hinting=true,xft:Symbola
-
-! enable urxvt perl extensions
-URxvt.perl-ext-common: tmux-cleanup
-
 ! solarized base colors
 #define S_black        #002b36
 #define S_darkblack        #073642
@@ -47,12 +25,6 @@ URxvt.perl-ext-common: tmux-cleanup
 #define S_darkcyan          #2aa198
 ! solarized special accents
 
-URxvt*background:            	S_black
-URxvt*foreground:            	S_blue
-URxvt*fadeColor:             	S_black
-URxvt*cursorColor:           	S_cyan
-URxvt*pointerColorBackground:	S_green
-URxvt*pointerColorForeground:	S_cyan
 
 *color0:                	S_darkblack
 *color8:                	S_black
