@@ -1,0 +1,67 @@
+#!/usr/bin/env python3
+"""Rank EU-only CachyOS and Chaotic-AUR mirrors without touching Arch's list."""
+import argparse
+import os
+from pathlib import Path
+import re
+import subprocess
+import tempfile
+from urllib.request import urlopen
+
+EU = 'AT,BE,BG,HR,CY,CZ,DK,EE,FI,FR,DE,GR,HU,IE,IT,LV,LT,LU,MT,NL,PL,PT,RO,SK,SI,ES,SE'
+CHAOTIC_SOURCE = 'https://gitlab.com/chaotic-aur/pkgbuilds/-/raw/main/chaotic-mirrorlist/mirrorlist'
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--output-dir', type=Path, default=Path('/etc/pacman.d'))
+    args = parser.parse_args()
+    # Do not inherit unrelated rate-mirrors settings from an interactive shell.
+    env = {k: v for k, v in os.environ.items() if not k.startswith('RATE_MIRRORS_')}
+    command = [
+        '/usr/bin/rate-mirrors', '--allow-root', '--protocol', 'https',
+        '--include-countries', EU, '--entry-country', 'DE',
+        '--concurrency', '1', '--max-mirrors-to-output', '10',
+        '--disable-untested-fallback', '--disable-comments-in-file',
+    ]
+    with tempfile.TemporaryDirectory(prefix='eu-repo-mirrors-') as directory:
+        stage = Path(directory)
+        subprocess.run(command + ['--save', str(stage / 'cachyos-mirrorlist'),
+                                  'cachyos', '--max-delay', '86400'],
+                       check=True, env=env)
+        with urlopen(CHAOTIC_SOURCE, timeout=30) as response:
+            source = response.read().decode()
+        # Country routers only: each selects an up-to-date mirror in that
+        # country. Global CDN/geo endpoints are excluded.
+        # Pass explicit country metadata to stdin rather than trusting the
+        # built-in Chaotic parser to understand its changing source format.
+        candidates = []
+        for line in source.splitlines():
+            match = re.fullmatch(
+                r'Server\s*=\s*https://([a-z]{2})-mirror\.chaotic\.cx/\$repo/\$arch\s*',
+                line.lstrip('# ').strip())
+            if match and match[1].upper() in EU.split(','):
+                host = line.split('=', 1)[1].strip().split('/$repo', 1)[0]
+                candidates.append(f'{host}\t{match[1].upper()}\n')
+        if not candidates:
+            raise RuntimeError('Official Chaotic mirrorlist contains no recognized EU mirrors')
+        subprocess.run(command + ['--save', str(stage / 'chaotic-mirrorlist'),
+                                  'stdin', '--path-to-test', 'chaotic-aur/x86_64/chaotic-aur.files',
+                                  '--path-to-return', '$repo/$arch', '--output-prefix', 'Server = '],
+                       input=''.join(candidates), text=True, check=True, env=env)
+        cachyos = (stage / 'cachyos-mirrorlist').read_text()
+        for variant in ('v3', 'v4'):
+            (stage / f'cachyos-{variant}-mirrorlist').write_text(
+                cachyos.replace('/$arch/', f'/$arch_{variant}/'))
+        # Finish both benchmarks before replacing any list. Keep backups.
+        for path in stage.iterdir():
+            if not any(line.startswith('Server = https://') for line in path.read_text().splitlines()):
+                raise RuntimeError(f'No usable servers in {path.name}')
+        args.output_dir.mkdir(parents=True, exist_ok=True)
+        for path in sorted(stage.iterdir()):
+            subprocess.run(['/usr/bin/install', '-m', '0644', '--backup=numbered',
+                            str(path), str(args.output_dir / path.name)], check=True)
+
+
+if __name__ == '__main__':
+    main()
