@@ -1,0 +1,363 @@
+# Based on hypr/.config/hypr/hyprland.lua.
+# Reference: https://docs.noctalia.dev/umbriel/
+# Install at ~/.config/umbriel/config.toml; validate with:
+# umbriel -c ~/.config/umbriel/config.toml config validate
+
+[general]
+mod_key = "Super"
+xwayland = true
+xwayland_native_resolution = true
+xwayland_primary_output = "DP-2"
+show_cheatsheet = false
+honor_restored_maximize = false
+# Umbriel manages spawned commands itself; no dependency on a UWSM session.
+autostart = [
+    "noctalia --daemon",
+    "firefox-nightly",
+    "vesktop --enable-features=WaylandWindowDecorations --ozone-platform-hint=auto",
+    "steam -silent",
+    "betterbird",
+    "bitwarden-desktop",
+    "enteauth",
+    "spotify-launcher",
+    "easyeffects --hide-window --service-mode",
+]
+
+[environment]
+CLUTTER_BACKEND = "wayland"
+GDK_BACKEND = "wayland,x11,*"
+SDL_VIDEODRIVER = "wayland"
+QT_QPA_PLATFORM = "wayland;xcb"
+QT_WAYLAND_DECORATION = "adwaita"
+XCURSOR_THEME = "Bibata-Modern-Ice"
+XCURSOR_SIZE = "32"
+MOZ_ENABLE_WAYLAND = "1"
+MOZ_DBUS_REMOTE = "1"
+PROTON_ENABLE_WAYLAND = "1"
+# Umbriel supplies its own XDG desktop/session variables.
+
+# Secondary display on the left, primary display on the right.
+# Umbriel has numeric scales, not Hyprland's "auto". Start at 1.0;
+# when changing DP-1's scale, set DP-2's x position to 3840 / that scale.
+[output.DP-1]
+mode = "3840x2160@160"
+position = [0, 0]
+scale = 1.0
+bit_depth = 10
+vrr = "always"
+tearing = true
+direct_scanout = true
+workspaces = ["browser", "irl-social", "gaming-social", "mails", "music", "misc"]
+cyclic_workspaces = true
+
+[output.DP-2]
+mode = "2560x1440@144"
+position = [3840, 0]
+scale = 1.0
+bit_depth = 10
+vrr = "always"
+tearing = true
+direct_scanout = true
+focus_at_startup = true
+# Keep the extra number-key destinations available as well.
+workspaces = ["primary", "8", "9", "10"]
+cyclic_workspaces = true
+
+[layout]
+mode = "dwindle"
+# Hyprland gaps_in = 6 contributes six pixels from each adjacent tile.
+gap = 12
+
+[layout.dwindle]
+preserve_split = true
+
+[layout.master]
+new_becomes_master = false
+
+[input.keyboard]
+layout = "us,de"
+repeat_rate = 50
+repeat_delay = 600
+
+[input.mouse]
+natural_scroll = false
+sensitivity = 0.0
+
+[input.touchpad]
+natural_scroll = false
+
+[input.cursor]
+theme = "Bibata-Modern-Ice"
+size = 32
+hardware_cursor = false
+follows_focus = false
+hide_when_typing = false
+hide_timeout_ms = 0
+
+# Closest available focus policy to Hyprland follow_mouse = 2.
+[input.focus]
+follows_mouse = "sloppy"
+hover_raises = false
+
+[appearance]
+border_width = 2
+outer_border_width = 0
+corner_radius = 12
+drag_opacity = 1.0
+opaque_fullscreen = true
+
+[appearance.title_bar]
+mode = "off"
+
+[appearance.blur]
+enabled = true
+optimized = true
+radius = 8
+passes = 3
+noise = 0.01
+contrast = 0.9
+brightness = 0.8
+
+[appearance.shadow]
+enabled = true
+softness = 10
+offset_x = 0
+offset_y = 0
+
+# Static fallback colors from hypr/.config/hypr/colors.lua.
+[colors]
+background = "#0f1416"
+text_primary = "#dee3e6"
+text_muted = "#899296"
+accent_primary = "#86d1e9"
+accent_secondary = "#b2cad3"
+shadow = "#00000040"
+
+[colors.border]
+focused = "#fbf3db"
+unfocused = "#181818"
+
+# Preserve the Hyprland curves; durations are approximate, in milliseconds.
+[animation]
+enabled = true
+duration_ms = 300
+curve = "wind"
+
+[animation.beziers]
+wind = [0.05, 0.9, 0.1, 1.05]
+winIn = [0.1, 1.1, 0.1, 1.1]
+winOut = [0.3, -0.3, 0.0, 1.0]
+
+[animation.windows_in]
+style = "slide"
+curve = "winIn"
+
+[animation.windows_out]
+style = "slide"
+duration_ms = 250
+curve = "winOut"
+
+[animation.windows_move]
+duration_ms = 250
+
+[animation.workspaces]
+style = "slide"
+duration_ms = 250
+
+[animation.border]
+duration_ms = 100
+curve = "linear"
+
+[animation.dim_unfocused]
+enabled = false
+
+[animation.layers]
+enabled = false
+
+[keybinds]
+"Mod+Up" = { action = "window-focus-up", repeat = false }
+"Mod+Down" = { action = "window-focus-down", repeat = false }
+"Mod+Left" = { action = "window-focus-left", repeat = false }
+"Mod+Right" = { action = "window-focus-right", repeat = false }
+"Mod+Shift+Up" = { action = "window-move-up", repeat = false }
+"Mod+Shift+Down" = { action = "window-move-down", repeat = false }
+"Mod+Shift+Left" = { action = "window-move-left", repeat = false }
+"Mod+Shift+Right" = { action = "window-move-right", repeat = false }
+"Mod+F" = { action = "window-toggle-fullscreen", repeat = false }
+"Mod+Shift+Space" = { action = "window-toggle-floating", repeat = false }
+"Mod+Space" = { action = "keyboard-layout-next", repeat = false }
+"Mod+Shift+Q" = { action = "window-close", repeat = false }
+"Mod+Shift+R" = { action = "config-reload", repeat = false }
+# Mod+left/right dragging is built in, including tiled-window resizing.
+"Mod+WheelDown" = "workspace-next"
+"Mod+WheelUp" = "workspace-previous"
+
+# Named targets preserve the original global number-key mapping despite
+# Umbriel numbering workspaces independently on each output.
+"Mod+1" = { action = "workspace-switch primary --output DP-2", repeat = false }
+"Mod+2" = { action = "workspace-switch browser --output DP-1", repeat = false }
+"Mod+3" = { action = "workspace-switch irl-social --output DP-1", repeat = false }
+"Mod+4" = { action = "workspace-switch gaming-social --output DP-1", repeat = false }
+"Mod+5" = { action = "workspace-switch mails --output DP-1", repeat = false }
+"Mod+6" = { action = "workspace-switch music --output DP-1", repeat = false }
+"Mod+7" = { action = "workspace-switch misc --output DP-1", repeat = false }
+"Mod+8" = { action = "workspace-switch --name 8 --output DP-2", repeat = false }
+"Mod+9" = { action = "workspace-switch --name 9 --output DP-2", repeat = false }
+"Mod+0" = { action = "workspace-switch --name 10 --output DP-2", repeat = false }
+"Mod+Shift+1" = { action = "window-move-to-workspace primary --output DP-2", repeat = false }
+"Mod+Shift+2" = { action = "window-move-to-workspace browser --output DP-1", repeat = false }
+"Mod+Shift+3" = { action = "window-move-to-workspace irl-social --output DP-1", repeat = false }
+"Mod+Shift+4" = { action = "window-move-to-workspace gaming-social --output DP-1", repeat = false }
+"Mod+Shift+5" = { action = "window-move-to-workspace mails --output DP-1", repeat = false }
+"Mod+Shift+6" = { action = "window-move-to-workspace music --output DP-1", repeat = false }
+"Mod+Shift+7" = { action = "window-move-to-workspace misc --output DP-1", repeat = false }
+"Mod+Shift+8" = { action = "window-move-to-workspace --name 8 --output DP-2", repeat = false }
+"Mod+Shift+9" = { action = "window-move-to-workspace --name 9 --output DP-2", repeat = false }
+"Mod+Shift+0" = { action = "window-move-to-workspace --name 10 --output DP-2", repeat = false }
+
+"XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
+"XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
+"XF86AudioMute" = { action = "spawn noctalia msg volume-mute", allow_when_locked = true, repeat = false }
+"Mod+XF86AudioMute" = { action = "spawn noctalia msg volume-osd", repeat = false }
+"XF86AudioPlay" = { action = "spawn noctalia msg media toggle", allow_when_locked = true, repeat = false }
+"XF86AudioNext" = { action = "spawn noctalia msg media next", allow_when_locked = true, repeat = false }
+"XF86AudioPrev" = { action = "spawn noctalia msg media previous", allow_when_locked = true, repeat = false }
+# Existing script uses xdotool and currently only identifies Xwayland clients.
+"Mod+period" = { action = "spawn ~/.local/bin/scripts/switch-audio-output.sh", allow_when_locked = true, repeat = false }
+
+"Mod+Escape" = { action = "spawn noctalia msg panel-toggle control-center", repeat = false }
+"Mod+L" = { action = "spawn noctalia msg session lock", allow_when_locked = true, repeat = false }
+"Mod+D" = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
+"Mod+Shift+Escape" = { action = "spawn noctalia msg panel-toggle session", repeat = false }
+"XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
+"XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
+"Mod+XF86MonBrightnessUp" = { action = "spawn noctalia msg nightlight-toggle", repeat = false }
+"XF86Tools" = { action = "spawn noctalia msg notification", repeat = false }
+"Mod+XF86Tools" = { action = "spawn noctalia msg notification-dnd-toggle", repeat = false }
+"Mod+Return" = { action = "spawn wezterm", repeat = false }
+"Print" = { action = "spawn noctalia msg screenshot-region", repeat = false }
+"Mod+Print" = { action = "spawn noctalia msg screenshot-annotate", repeat = false }
+"Mod+Shift+Print" = { action = "spawn noctalia msg plugin alexander/screen-toolkit:service all toggle", repeat = false }
+
+[[layer_rule]]
+match.namespace = "^noctalia-background-.*$"
+blur = true
+blur_popups = true
+blur_ignore_alpha = 0.5
+
+[[layer_rule]]
+match.namespace = "^noctalia-(bar-.+|notification|dock|panel|attached-panel|osd|window-switcher)$"
+blur = true
+blur_popups = true
+blur_ignore_alpha = 0.5
+
+[[layer_rule]]
+match.namespace = "^noctalia-(notification|dock|panel|attached-panel|osd|window-switcher)$"
+blur_optimized = false
+
+# Rules combine in order; ordinary applications remain opaque.
+[[window_rule]]
+opacity = 1.0
+blur = true
+blur_popups = true
+
+# Explicit letter classes avoid relying on inline (?i) regex extensions.
+[[window_rule]]
+match.app_id = '^(org\.wezfurlong\.wezterm|[Ww]ezterm|[Cc]ode|[Cc]ode-oss|[Cc]ode-url-handler|[Cc]ode-oss-url-handler|[Vv][Ss][Cc]odium|[Cc]odium|[Kk]itty|[Aa]lacritty|[Ff]oot|[Ff]ootclient|org\.gnome\.Terminal|gnome-terminal-server|[Kk]onsole|org\.kde\.konsole|[Nn]vim|[Nn]eovim|[Nn]eovide|[Gg]oneovim|[Ee]macs|org\.gnu\.Emacs|[Kk]ate|org\.kde\.kate|[Gg]edit|org\.gnome\.TextEditor|[Ss]ublime_text|[Ss]ublime-text)$'
+opacity = 0.9
+# Fullscreen opacity is handled by appearance.opaque_fullscreen.
+
+[[window_rule]]
+match.app_id = ".*firefox.*"
+match.title = ".*(Netflix|YouTube|Twitch).*"
+opacity = 1.0
+
+[[window_rule]]
+match.app_id = '.*org\.cachyos\.hello.*'
+default_output = "DP-2"
+default_workspace = "primary"
+
+# Umbriel's startup selector covers 60 seconds, rather than only the first window.
+[[window_rule]]
+match.app_id = ".*firefox.*"
+match.at_startup = true
+default_output = "DP-1"
+default_workspace = "browser"
+
+[[window_rule]]
+match.app_id = ".*(TelegramDesktop|Discord|discord|vesktop).*"
+default_output = "DP-1"
+default_workspace = "irl-social"
+
+[[window_rule]]
+match.app_id = ".*steam.*"
+default_output = "DP-1"
+default_workspace = "gaming-social"
+
+[[window_rule]]
+match.app_id = '.*(Mail|[Tt]hunderbird|io\.ente\.auth|[Ee]nteauth|[Bb]itwarden|eu\.betterbird\.Betterbird|[Bb]etterbird).*'
+default_output = "DP-1"
+default_workspace = "mails"
+
+[[window_rule]]
+match.app_id = ".*(Spotify|spotify|easyeffects).*"
+default_output = "DP-1"
+default_workspace = "music"
+
+[[window_rule]]
+match.app_id = ".*flameshot.*"
+match.title = ".*flameshot.*"
+default_output = "DP-2"
+default_floating = true
+default_pinned = true
+default_fullscreen = true
+default_position = { x = 0, y = 0, anchor = "top_left" }
+border_width = 0
+blur = false
+shadow = false
+
+[[window_rule]]
+match.app_id = '.*(dota2|wow\.exe).*'
+default_output = "DP-2"
+default_workspace = "primary"
+default_fullscreen = true
+default_floating = false
+tearing = true
+blur = false
+shadow = false
+border_width = 1
+
+[[window_rule]]
+match.title = ".*(Diablo IV|Path of Exile|Satisfactory).*"
+default_output = "DP-2"
+default_workspace = "primary"
+default_fullscreen = true
+default_floating = false
+tearing = true
+blur = false
+shadow = false
+border_width = 1
+
+[[window_rule]]
+match.title = '.*Battle\.net.*'
+default_output = "DP-1"
+default_workspace = "gaming-social"
+default_floating = false
+blur = false
+shadow = false
+border_width = 1
+
+[[window_rule]]
+match.app_id = ".*xwaylandvideobridge.*"
+default_focused = false
+default_floating = true
+default_floating_size_px = { width = 1, height = 1 }
+opacity = 0.0
+blur = false
+shadow = false
+border_width = 0
+
+[[window_rule]]
+match.app_id = "Exiled Exchange 2"
+blur = false
+dim_behind = 0.0
