@@ -1,0 +1,15 @@
+[Trigger]
+Operation = Install
+Operation = Upgrade
+Type = Package
+Target = cachyos-mirrorlist
+Target = cachyos-v3-mirrorlist
+Target = cachyos-v4-mirrorlist
+Target = chaotic-mirrorlist
+
+[Action]
+Description = Refresh EU-only CachyOS and Chaotic-AUR mirrors...
+When = PostTransaction
+Depends = rate-mirrors
+Depends = python
+Exec = /usr/local/sbin/update-eu-repo-mirrors
