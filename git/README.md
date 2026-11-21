@@ -39,3 +39,14 @@ Color auto-detection, indent heuristics, and normal untracked-file display stay
 at their defaults. No forced merge commits, merge summaries, automatic rebase,
 or automatic stash behavior is added. Use `git pull --rebase` explicitly when
 rebasing local commits is intended; do not use it to rewrite shared history.
+
+## Small alias set
+
+`git unstage PATH` removes a path from the index without discarding its working
+copy. `git last` shows the latest commit with a file summary; `git graph` shows
+a compact decorated graph; `git show-commits-for-file PATH` searches file
+history across refs and accepts paths containing spaces.
+
+These aliases invoke Git directly, not shell functions. The old git up,
+commit-count-based branch/rebase helpers, and deleted-file shell helper are
+retired. Standard Git commands remain available for deliberate operations.

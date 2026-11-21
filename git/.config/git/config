@@ -29,3 +29,9 @@
     prune = true
 [merge]
     conflictStyle = zdiff3
+
+[alias]
+    unstage = restore --staged
+    last = log -1 --stat
+    graph = log --graph --decorate --oneline --all
+    show-commits-for-file = log --all --
