@@ -15,5 +15,8 @@ Enable the selected implementation on a restored system with:
 systemctl enable --now systemd-timesyncd.service
 ```
 
-The adjacent `list-of-services.txt` is a historical inventory, not the current
-enablement recipe.
+The adjacent `list-of-services.txt` records installed system and user service
+unit files and enablement as of 2026-11-21, not running-service state. Refresh
+it with `python3 systemd/update-service-inventory.py` from a normal user
+session. Generated units and masks are retained; transient units are excluded.
+This is an inventory, not a bulk enablement recipe.
