@@ -1,25 +1,25 @@
 [colors]
 ; Values in the X resources db can be referenced
 ; Colors are argb
-bg        =   ${xrdb:color0}
+bg        =   ${xrdb:color0:#073642}
 bg-alt    =   #271c24
-fg        =   ${xrdb:color15}
-fg-alt    =   ${xrdb:color8}
-red       =   ${xrdb:color1}
-green     =   ${xrdb:color2}
-yellow    =   ${xrdb:color3}
-orange    =   ${xrdb:color9}
-blue      =   ${xrdb:color4}
-blue-alt  =   ${xrdb:color12}
-magenta   =   ${xrdb:color5}
-cyan      =   ${xrdb:color6}
-white     =   ${xrdb:color7}
-white-alt =   ${xrdb:color15}
-base01    =   ${xrdb:color10}
+fg        =   ${xrdb:color15:#fdf6e3}
+fg-alt    =   ${xrdb:color8:#002b36}
+red       =   ${xrdb:color1:#dc322f}
+green     =   ${xrdb:color2:#859900}
+yellow    =   ${xrdb:color3:#b58900}
+orange    =   ${xrdb:color9:#cb4b16}
+blue      =   ${xrdb:color4:#268bd2}
+blue-alt  =   ${xrdb:color12:#839496}
+magenta   =   ${xrdb:color5:#d33682}
+cyan      =   ${xrdb:color6:#2aa198}
+white     =   ${xrdb:color7:#eee8d5}
+white-alt =   ${xrdb:color15:#fdf6e3}
+base01    =   ${xrdb:color10:#586e75}
 
 [bar/top]
 ;monitor = ${env:MONITOR:HDMI-A-0}
-monitor = ${env:MONITOR:DisplayPort-0}
+monitor = ${env:MONITOR:}
 
 ; Dimension defined as pixel value (e.g. 35) or percentage (e.g. 50%),
 ; the percentage can optionally be extended with a pixel offset like so:
@@ -65,11 +65,11 @@ module-margin-left = 0
 module-margin-right = 0
 
 modules-left = i3
-#modules-center = music
+modules-center = music
 modules-right = xkeyboard powermenu openweathermap date separator_white
 
 ; needs to be defined, else the tray is disabled.
-tray-position = right
+tray-position = ${env:TRAY_POSITION:right}
 tray-padding = 2
 tray-background = ${colors.fg-alt}
 tray-scale = 1.0
@@ -260,21 +260,18 @@ menu-0-1 = power off
 menu-0-1-exec = menu-open-2
 
 menu-1-0 = reboot
-menu-1-0-exec = sudo reboot
+menu-1-0-exec = systemctl reboot
 
 menu-2-0 = power off
-menu-2-0-exec = sudo poweroff
+menu-2-0-exec = systemctl poweroff
 
 [module/music]
 type = custom/script
-tail = true
-
+interval = 1
 label = %output%
-exec = "python ~/.config/polybar/spotipyClient.py status"
-;exec = ~/.config/polybar/mpris.sh
-
+exec = ~/.config/polybar/mpris.sh
 click-left = playerctl play-pause
-click-right = "python ~/.config/polybar/spotipyClient.py save-remove"
+click-right = playerctl stop
 scroll-down = playerctl previous
 scroll-up = playerctl next
 
