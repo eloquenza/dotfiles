@@ -321,21 +321,6 @@ popup_during_fullscreen smart
 ###########################################################################################
 # SPECIFIC WINDOW SETTINGS
 ###########################################################################################
-## Plasma Integration
-## Avoid tiling popups, dropdown windows from plasma
-# for the first time, manually resize them, i3 will remember the setting for floating windows
-for_window [class="plasmashell"] floating enable;
-for_window [class="Plasma"] floating enable; border none
-for_window [title="plasma-desktop"] floating enable; border none
-for_window [class="krunner"] floating enable; border none
-for_window [class="Kmix"] floating enable; border none
-for_window [class="Klipper"] floating enable; border none
-for_window [class="Plasmoidviewer"] floating enable; border none
-
-# Try to kill the wallpaper set by Plasma (it takes up the entire workspace and hides everything)
-exec --no-startup-id wmctrl -c Plasma
-for_window [title="Desktop — Plasma"] kill; floating enable; border none
-
 # Assign specific applications/windows to specific workspaces
 assign [class="dota2"] "$w1"
 assign [class="wow.exe"] "$w1"
