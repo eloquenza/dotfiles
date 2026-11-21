@@ -1,155 +1,22 @@
-#!/bin/bash
-
-# finds the active sink for pulse audio and increments the volume. useful when you have multiple audio outputs and have a key bound to vol-up and down
-
-osd='no'
-inc='2'
-capvol='no'
-maxvol='200'
-tmpfile='/tmp/pasink.tmp'
-autosync='yes'
-
-active_sink=`pacmd list-sinks |awk '/* index:/{print $3}'`
-limit=$(expr 100 - ${inc})
-maxlimit=$(expr ${maxvol} - ${inc})
-
-function volUp {
-
-        getCurVol
-
-        if [ ${capvol} = 'yes' ]
-        then
-                if [ ${curVol} -le 100 -a ${curVol} -ge ${limit} ]
-                then
-                        pactl set-sink-volume ${active_sink} -- 100%
-                elif [ ${curVol} -lt ${limit} ]
-                then
-                        pactl set-sink-volume ${active_sink} -- +${inc}%
-                fi
-        elif [ ${curVol} -le ${maxvol} -a ${curVol} -ge ${maxlimit} ]
-        then
-                pactl set-sink-volume ${active_sink} ${maxvol}%
-        elif [ ${curVol} -lt ${maxlimit} ]
-        then
-                pactl set-sink-volume ${active_sink} +${inc}%
-        fi
-
-        getCurVol
-
-        if [ ${osd} = 'yes' ]
-        then
-                qdbus org.kde.kded /modules/kosd showVolume ${curVol} 0
-        fi
-
-        if [ ${autosync} = 'yes' ]
-        then
-                volSync
-        fi
-}
-
-function volDown {
-
-        pactl set-sink-volume ${active_sink} -${inc}%
-        getCurVol
-
-        if [ ${osd} = 'yes' ]
-        then
-                qdbus org.kde.kded /modules/kosd showVolume ${curVol} 0
-        fi
-
-        if [ ${autosync} = 'yes' ]
-        then
-                volSync
-        fi
-
-}
-
-function getSinkInputs {
-
-        inputs=`pacmd list-sink-inputs |grep -B 4 'sink: '${1}' ' |awk '/index:/{print $2}' >${tmpfile}`
-        input_array=`cat $tmpfile`
-}
-
-function volSync {
-
-        getSinkInputs ${active_sink}
-        getCurVol
-
-        for each in ${input_array}
-        do
-                pactl set-sink-input-volume ${each} ${curVol}%
-        done
-
-}
-
-function getCurVol {
-
-        curVol=`pacmd list-sinks |grep -A 15 'index: '${active_sink}'' |grep 'volume:' |egrep -v 'base volume:' |awk -F : '{print $3}' |grep -o -P '.{0,3}%'|sed s/.$// |tr -d ' '`
-
-}
-
-function volMute {
-
-        case "$1" in
-                mute)
-                        pactl set-sink-mute ${active_sink} 1
-                        curVol=0
-                        status=1
-                ;;
-                unmute)
-                        pactl set-sink-mute ${active_sink} 0
-                        getCurVol
-                        status=0
-                ;;
-        esac
-
-        if [ ${osd} = 'yes' ]
-        then
-                qdbus org.kde.kded /modules/kosd showVolume ${curVol} ${status}
-        fi
-
-}
-
-function volMuteStatus {
-
-        curStatus=`pacmd list-sinks |grep -A 15 'index: '${active_sink}'' |awk '/muted/{ print $2}'`
-
-}
-
-
-case "$1" in
-        --up)
-                volUp
-        ;;
-        --down)
-                volDown
-        ;;
-        --togmute)
-		volMuteStatus
-                if [ ${curStatus} = 'yes' ]
-	        then
-        	        volMute unmute
-	        else
-        	        volMute mute
-	        fi
-        ;;
-        --mute)
-                volMute mute
-        ;;
-        --unmute)
-                volMute unmute
-        ;;
-        --sync)
-                volSync
-	;;
-        *)
-		getCurVol
-		volMuteStatus
-                if [ ${curStatus} = 'yes' ]
-                then
-			echo " $curVol%"
-		else
-			echo " $curVol%"
-		fi
-        ;;
+#!/bin/sh
+# Works with pipewire-pulse; pacmd and KDE OSD helpers are not required.
+command -v pactl >/dev/null 2>&1 || exit 0
+sink='@DEFAULT_SINK@'
+volume=$(pactl get-sink-volume "$sink" 2>/dev/null | awk '
+    { for (i = 1; i <= NF; i++) if ($i ~ /^[0-9]+%$/) { sub(/%$/, "", $i); print $i; exit } }')
+[ -n "$volume" ] || exit 0
+case "${1:-}" in
+    --up)
+        next=$((volume + 2)); [ "$next" -le 200 ] || next=200
+        pactl set-sink-volume "$sink" "$next%" ;;
+    --down)
+        next=$((volume - 2)); [ "$next" -ge 0 ] || next=0
+        pactl set-sink-volume "$sink" "$next%" ;;
+    --togmute) pactl set-sink-mute "$sink" toggle ;;
+    --mute) pactl set-sink-mute "$sink" 1 ;;
+    --unmute) pactl set-sink-mute "$sink" 0 ;;
+    '')
+        mute=$(pactl get-sink-mute "$sink" 2>/dev/null) || exit 0
+        case "$mute" in *yes) printf ' %s%%\n' "$volume";; *) printf ' %s%%\n' "$volume";; esac ;;
+    *) printf 'Unknown volume action: %s\n' "$1" >&2; exit 2 ;;
 esac

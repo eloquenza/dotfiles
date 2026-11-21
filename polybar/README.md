@@ -25,3 +25,9 @@ No automatic geolocation service is contacted. Requests use HTTPS, timeouts,
 and validated numeric temperatures; the forecast is optional if unavailable.
 See the [OpenWeather API reference](https://openweathermap.org/api/current).
 
+
+## Audio
+
+The volume helper uses pactl against the current default sink, compatible with
+pipewire-pulse. It keeps two-percent steps and the previous 200% upper bound;
+no pacmd, fixed sink index, or KDE OSD service is required. 
