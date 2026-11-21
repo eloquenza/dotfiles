@@ -18,3 +18,14 @@
     diffFilter = delta --color-only
 [delta]
     navigate = true
+
+[commit]
+    verbose = true
+[diff]
+    mnemonicPrefix = true
+[submodule]
+    fetchJobs = 0
+[fetch]
+    prune = true
+[merge]
+    conflictStyle = zdiff3

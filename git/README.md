@@ -25,3 +25,17 @@ invoke delta directly or unset that override only in their child process.
 
 There is no global pull/rebase or merge-history policy. In the installed Git
 2.56, an unconfigured pull defaults to fast-forward-only.
+
+## Approved conveniences
+
+- commit.verbose shows the staged diff in the editor without adding it to the
+  commit message.
+- diff.mnemonicPrefix labels comparisons with index/worktree/commit prefixes.
+- submodule.fetchJobs=0 lets Git choose reasonable parallelism.
+- fetch.prune removes stale remote-tracking refs, not local branches.
+- merge.conflictStyle=zdiff3 includes base context while trimming matching edges.
+
+Color auto-detection, indent heuristics, and normal untracked-file display stay
+at their defaults. No forced merge commits, merge summaries, automatic rebase,
+or automatic stash behavior is added. Use `git pull --rebase` explicitly when
+rebasing local commits is intended; do not use it to rewrite shared history.
