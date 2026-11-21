@@ -1,0 +1,2517 @@
+{
+  "date": "2026-11-13",
+  "host_os": "CachyOS",
+  "scope": "read-only configuration audit; metadata only",
+  "keep_i3": true,
+  "no_removals": true,
+  "candidate_paths": [
+    {
+      "group": "user-services",
+      "path": "/home/eloquenza/.config/systemd/user",
+      "exists": true,
+      "kind": "directory",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "pipewire",
+      "path": "/home/eloquenza/.config/pipewire/pipewire.conf.d/99-gaming-quantum.conf",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "pipewire",
+      "path": "/home/eloquenza/.config/pipewire/pipewire-pulse.conf.d/99-gaming-buffer.conf",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "easyeffects",
+      "path": "/home/eloquenza/.local/share/easyeffects/input",
+      "exists": true,
+      "kind": "directory",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "easyeffects",
+      "path": "/home/eloquenza/.local/share/easyeffects/output",
+      "exists": true,
+      "kind": "directory",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "easyeffects",
+      "path": "/home/eloquenza/.local/share/easyeffects/autoload",
+      "exists": true,
+      "kind": "directory",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "easyeffects",
+      "path": "/home/eloquenza/.config/easyeffects/db",
+      "exists": true,
+      "kind": "directory",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "audio-jack-patch",
+      "path": "/etc/modprobe.d/hda-jack-retask.conf",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "audio-jack-patch",
+      "path": "/usr/lib/firmware/hda-jack-retask.fw",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "fish",
+      "path": "/home/eloquenza/.config/fish/fish_plugins",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "fish",
+      "path": "/home/eloquenza/.config/fish/functions/fish_user_key_bindings.fish",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "fish",
+      "path": "/home/eloquenza/.config/fish/fish_variables",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "noctalia",
+      "path": "/home/eloquenza/.config/noctalia/settings.json",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "noctalia",
+      "path": "/home/eloquenza/.config/noctalia/plugins.json",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "noctalia",
+      "path": "/home/eloquenza/.config/noctalia/plugins/screen-toolkit/settings.json",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "noctalia",
+      "path": "/home/eloquenza/.config/noctalia/plugins/weekly-calendar/settings.json",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "noctalia",
+      "path": "/home/eloquenza/.config/noctalia/plugins/privacy-indicator/settings.json",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "noctalia",
+      "path": "/home/eloquenza/.config/noctalia/plugins/slowbongo/settings.json",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "desktop-theme",
+      "path": "/home/eloquenza/.config/gtk-3.0/settings.ini",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "desktop-theme",
+      "path": "/home/eloquenza/.config/gtk-3.0/gtk.css",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "desktop-theme",
+      "path": "/home/eloquenza/.config/gtk-4.0/settings.ini",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "desktop-theme",
+      "path": "/home/eloquenza/.config/gtk-4.0/gtk.css",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "desktop-theme",
+      "path": "/home/eloquenza/.config/qt5ct/qt5ct.conf",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "desktop-theme",
+      "path": "/home/eloquenza/.config/qt6ct/qt6ct.conf",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "desktop-theme",
+      "path": "/home/eloquenza/.config/xsettingsd/xsettingsd.conf",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "desktop-theme",
+      "path": "/home/eloquenza/.config/Kvantum/kvantum.kvconfig",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "desktop-theme",
+      "path": "/home/eloquenza/.config/kdeglobals",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "desktop-theme",
+      "path": "/home/eloquenza/.gtkrc-2.0",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "desktop-theme",
+      "path": "/home/eloquenza/.config/fontconfig/fonts.conf",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "scripts",
+      "path": "/home/eloquenza/.local/bin/screenshot-annotate",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "scripts",
+      "path": "/home/eloquenza/.local/bin/screenshot-quick",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "scripts",
+      "path": "/home/eloquenza/.local/bin/start-picom-x11",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "scripts",
+      "path": "/home/eloquenza/development/personal/scripts/cpu-find-l3-cache.sh",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "scripts",
+      "path": "/home/eloquenza/development/personal/scripts/run-on-3d-cache.sh",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "scripts",
+      "path": "/home/eloquenza/development/personal/scripts/run-on-3d-cache_wayland.sh",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "scripts",
+      "path": "/home/eloquenza/development/personal/scripts/count-pdf-pages.sh",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "x11",
+      "path": "/home/eloquenza/.config/picom/picom.conf",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "x11",
+      "path": "/home/eloquenza/.config/autostart/picom.desktop",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "x11",
+      "path": "/home/eloquenza/.config/polybar/config",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "x11",
+      "path": "/home/eloquenza/.config/polybar/launch.sh",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "hardware",
+      "path": "/etc/udev/rules.d/50-keychron.rules",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "hardware",
+      "path": "/etc/udev/rules.d/99-powercap.rules",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "hardware",
+      "path": "/etc/udev/rules.d/60-ioschedulers.rules",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "hardware",
+      "path": "/etc/environment.d/30-opencl.conf",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "hardware",
+      "path": "/etc/profile.d/opencl.sh",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "diagnostics",
+      "path": "/etc/sysctl.d/90-crash-debug.conf",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "diagnostics",
+      "path": "/etc/sysctl.d/99-crash-watchdog.conf",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "diagnostics",
+      "path": "/etc/systemd/journald.conf.d/90-crash-debug.conf",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "shell-git",
+      "path": "/home/eloquenza/.gitconfig",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "shell-git",
+      "path": "/home/eloquenza/.config/git/ignore",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "shell-git",
+      "path": "/home/eloquenza/.bashrc",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "shell-git",
+      "path": "/home/eloquenza/.bash_profile",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "shell-git",
+      "path": "/home/eloquenza/.profile",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "shell-git",
+      "path": "/home/eloquenza/.zshrc",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "shell-git",
+      "path": "/home/eloquenza/.fzf.bash",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "shell-git",
+      "path": "/home/eloquenza/.fzf.zsh",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "code",
+      "path": "/home/eloquenza/.config/Code/User/settings.json",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "code",
+      "path": "/home/eloquenza/.config/code-flags.conf",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "code",
+      "path": "/home/eloquenza/.config/Code/User/profiles/-25410e99/settings.json",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "code",
+      "path": "/home/eloquenza/.config/Code/User/profiles/-25410e99/extensions.json",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "media",
+      "path": "/home/eloquenza/.config/mpv/mpv.conf",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "media",
+      "path": "/home/eloquenza/.config/mpv/input.conf",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "media",
+      "path": "/home/eloquenza/.config/mpv/shaders",
+      "exists": true,
+      "kind": "directory",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "media",
+      "path": "/home/eloquenza/.config/pympress",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "media",
+      "path": "/home/eloquenza/.local/share/applications/io.github.pympress.desktop",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "media",
+      "path": "/home/eloquenza/.config/spicetify/config-xpui.ini",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "media",
+      "path": "/etc/spotify-launcher.conf",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "other-tools",
+      "path": "/home/eloquenza/.config/micro/bindings.json",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "other-tools",
+      "path": "/home/eloquenza/.config/btop/btop.conf",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "other-tools",
+      "path": "/home/eloquenza/.config/htop/htoprc",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "other-tools",
+      "path": "/home/eloquenza/.config/nvtop/nvtop.colors",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "other-tools",
+      "path": "/home/eloquenza/.config/cava/config",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "other-tools",
+      "path": "/home/eloquenza/.config/fuzzel/fuzzel.ini",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "other-tools",
+      "path": "/home/eloquenza/.config/flameshot/flameshot.ini",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "other-tools",
+      "path": "/home/eloquenza/.config/xfce4/xfconf/xfce-perchannel-xml/thunar.xml",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "other-tools",
+      "path": "/home/eloquenza/.config/qimgv/qimgv.conf",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "boot",
+      "path": "/etc/default/limine",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "boot",
+      "path": "/etc/limine-snapper-sync.conf",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "boot",
+      "path": "/etc/snapper/configs/root",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "boot",
+      "path": "/etc/conf.d/snapper",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "boot",
+      "path": "/etc/plymouth/plymouthd.conf",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "boot",
+      "path": "/etc/mkinitcpio.conf",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "boot",
+      "path": "/etc/mkinitcpio.conf.d/10-limine-snapper-sync.conf",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "system-policy",
+      "path": "/etc/scx_loader/config.toml",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "system-policy",
+      "path": "/etc/sddm.conf.d/sddm.conf",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "system-policy",
+      "path": "/etc/pacman.conf",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "system-policy",
+      "path": "/etc/locale.conf",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "system-policy",
+      "path": "/etc/locale.gen",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "system-policy",
+      "path": "/etc/vconsole.conf",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "system-policy",
+      "path": "/etc/default/keyboard",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "system-policy",
+      "path": "/etc/default/locale",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "system-policy",
+      "path": "/etc/X11/xorg.conf.d/00-keyboard.conf",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "system-policy",
+      "path": "/etc/fstab",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "system-policy",
+      "path": "/etc/ufw/ufw.conf",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "system-policy",
+      "path": "/etc/ufw/user.rules",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "system-policy",
+      "path": "/etc/ufw/user6.rules",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "system-policy",
+      "path": "/etc/ssh/sshd_config",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "system-policy",
+      "path": "/home/eloquenza/.config/user-dirs.dirs",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "metadata-only-review",
+      "path": "/home/eloquenza/.ssh/config",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "metadata-only-review",
+      "path": "/home/eloquenza/.condarc",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "metadata-only-review",
+      "path": "/home/eloquenza/.arduino15/arduino-cli.yaml",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "metadata-only-review",
+      "path": "/home/eloquenza/.codex/config.toml",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "metadata-only-review",
+      "path": "/home/eloquenza/.claude/settings.json",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "cleanup-review-only",
+      "path": "/home/eloquenza/.config/matugen/config.toml",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "cleanup-review-only",
+      "path": "/home/eloquenza/.config/matugen/config.toml.bak",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "cleanup-review-only",
+      "path": "/home/eloquenza/.config/wezterm/diagnostic.lua",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "cleanup-review-only",
+      "path": "/home/eloquenza/.config/wezterm/TERMINAL-REVIEW.md",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "cleanup-review-only",
+      "path": "/usr/local/bin/ambxst",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "cleanup-review-only",
+      "path": "/usr/local/bin/remove-nvidia",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "cleanup-review-only",
+      "path": "/home/eloquenza/development/personal/scripts/tmp.sh",
+      "exists": true,
+      "kind": "file",
+      "action": "review only; no configuration copied"
+    },
+    {
+      "group": "mail-style",
+      "path": "/home/eloquenza/.thunderbird/7sulj4li.default-default/user.js",
+      "exists": true,
+      "kind": "file",
+      "action": "review preferences only"
+    },
+    {
+      "group": "mail-style",
+      "path": "/home/eloquenza/.thunderbird/7sulj4li.default-default/chrome/userChrome.css",
+      "exists": true,
+      "kind": "file",
+      "action": "review styling glue only"
+    },
+    {
+      "group": "mail-style",
+      "path": "/home/eloquenza/.thunderbird/7sulj4li.default-default/chrome/userContent.css",
+      "exists": true,
+      "kind": "file",
+      "action": "review styling glue only"
+    }
+  ],
+  "tracked_path_comparisons": [
+    {
+      "repo": ".Xresources",
+      "live": "/home/eloquenza/.Xresources",
+      "state": "missing"
+    },
+    {
+      "repo": "NetworkManager/etc/NetworkManager/NetworkManager.conf",
+      "live": "/etc/NetworkManager/NetworkManager.conf",
+      "state": "DIFFERENT"
+    },
+    {
+      "repo": "NetworkManager/etc/NetworkManager/conf.d/dns.conf",
+      "live": "/etc/NetworkManager/conf.d/dns.conf",
+      "state": "missing"
+    },
+    {
+      "repo": "NetworkManager/etc/NetworkManager/conf.d/rc-manager.conf",
+      "live": "/etc/NetworkManager/conf.d/rc-manager.conf",
+      "state": "missing"
+    },
+    {
+      "repo": "aria2/etc/aria2/pacman-aria2.conf",
+      "live": "/etc/aria2/pacman-aria2.conf",
+      "state": "missing"
+    },
+    {
+      "repo": "dunst/dunstrc",
+      "live": "/home/eloquenza/.config/dunst/dunstrc",
+      "state": "linked"
+    },
+    {
+      "repo": "etc/default/cpupower",
+      "live": "/etc/default/cpupower",
+      "state": "missing"
+    },
+    {
+      "repo": "etc/default/grub",
+      "live": "/etc/default/grub",
+      "state": "missing"
+    },
+    {
+      "repo": "etc/locale.conf",
+      "live": "/etc/locale.conf",
+      "state": "DIFFERENT"
+    },
+    {
+      "repo": "etc/mkinitcpio.conf",
+      "live": "/etc/mkinitcpio.conf",
+      "state": "DIFFERENT"
+    },
+    {
+      "repo": "etc/modprobe.d/nvidia.conf",
+      "live": "/etc/modprobe.d/nvidia.conf",
+      "state": "missing"
+    },
+    {
+      "repo": "etc/resolvconf.conf",
+      "live": "/etc/resolvconf.conf",
+      "state": "missing"
+    },
+    {
+      "repo": "etc/sysctl.d/99-sysctl.conf",
+      "live": "/etc/sysctl.d/99-sysctl.conf",
+      "state": "missing"
+    },
+    {
+      "repo": "etc/udev/rules.d/60-ioschedulers.rules",
+      "live": "/etc/udev/rules.d/60-ioschedulers.rules",
+      "state": "DIFFERENT"
+    },
+    {
+      "repo": "etc/udev/rules.d/98-monitor-hotplug.rules",
+      "live": "/etc/udev/rules.d/98-monitor-hotplug.rules",
+      "state": "missing"
+    },
+    {
+      "repo": "fish/.config/fish/config.fish",
+      "live": "/home/eloquenza/.config/fish/config.fish",
+      "state": "linked"
+    },
+    {
+      "repo": "git/.gitconfig",
+      "live": "/home/eloquenza/.gitconfig",
+      "state": "DIFFERENT"
+    },
+    {
+      "repo": "git/.gitignore_global",
+      "live": "/home/eloquenza/.gitignore_global",
+      "state": "missing"
+    },
+    {
+      "repo": "hypr/.config/hypr/colors.lua",
+      "live": "/home/eloquenza/.config/hypr/colors.lua",
+      "state": "linked"
+    },
+    {
+      "repo": "hypr/.config/hypr/hypridle.conf",
+      "live": "/home/eloquenza/.config/hypr/hypridle.conf",
+      "state": "linked"
+    },
+    {
+      "repo": "hypr/.config/hypr/hyprland.lua",
+      "live": "/home/eloquenza/.config/hypr/hyprland.lua",
+      "state": "linked"
+    },
+    {
+      "repo": "hypr/.config/hypr/hyprlock.conf",
+      "live": "/home/eloquenza/.config/hypr/hyprlock.conf",
+      "state": "linked"
+    },
+    {
+      "repo": "hypr/.config/hypr/hyprpaper.conf",
+      "live": "/home/eloquenza/.config/hypr/hyprpaper.conf",
+      "state": "linked"
+    },
+    {
+      "repo": "hypr/.config/hypr/noctalia/noctalia-colors.conf",
+      "live": "/home/eloquenza/.config/hypr/noctalia/noctalia-colors.conf",
+      "state": "linked"
+    },
+    {
+      "repo": "hypr/.config/hypr/scheme/current.conf",
+      "live": "/home/eloquenza/.config/hypr/scheme/current.conf",
+      "state": "linked"
+    },
+    {
+      "repo": "hypr/.config/hypr/shaders/vibrance-test.glsl",
+      "live": "/home/eloquenza/.config/hypr/shaders/vibrance-test.glsl",
+      "state": "linked"
+    },
+    {
+      "repo": "hypr/.config/hypr/xdph.conf",
+      "live": "/home/eloquenza/.config/hypr/xdph.conf",
+      "state": "linked"
+    },
+    {
+      "repo": "i3/.config/i3/config",
+      "live": "/home/eloquenza/.config/i3/config",
+      "state": "linked"
+    },
+    {
+      "repo": "kde/.config/plasma-workspace/env/set_window_manager.sh",
+      "live": "/home/eloquenza/.config/plasma-workspace/env/set_window_manager.sh",
+      "state": "missing"
+    },
+    {
+      "repo": "kitty/README.md",
+      "live": "/home/eloquenza/.config/kitty/README.md",
+      "state": "missing"
+    },
+    {
+      "repo": "kitty/colors.conf",
+      "live": "/home/eloquenza/.config/kitty/colors.conf",
+      "state": "linked"
+    },
+    {
+      "repo": "kitty/kitty.conf",
+      "live": "/home/eloquenza/.config/kitty/kitty.conf",
+      "state": "linked"
+    },
+    {
+      "repo": "noctalia/.config/noctalia/appearance.toml",
+      "live": "/home/eloquenza/.config/noctalia/appearance.toml",
+      "state": "linked"
+    },
+    {
+      "repo": "noctalia/.config/noctalia/apps.toml",
+      "live": "/home/eloquenza/.config/noctalia/apps.toml",
+      "state": "linked"
+    },
+    {
+      "repo": "noctalia/.config/noctalia/hooks/app-roles.py",
+      "live": "/home/eloquenza/.config/noctalia/hooks/app-roles.py",
+      "state": "linked"
+    },
+    {
+      "repo": "noctalia/.config/noctalia/hooks/betterbird.sh",
+      "live": "/home/eloquenza/.config/noctalia/hooks/betterbird.sh",
+      "state": "linked"
+    },
+    {
+      "repo": "noctalia/.config/noctalia/hooks/spotify.sh",
+      "live": "/home/eloquenza/.config/noctalia/hooks/spotify.sh",
+      "state": "linked"
+    },
+    {
+      "repo": "noctalia/.config/noctalia/hooks/system-palette.py",
+      "live": "/home/eloquenza/.config/noctalia/hooks/system-palette.py",
+      "state": "linked"
+    },
+    {
+      "repo": "noctalia/.config/noctalia/palettes/Selenized.json",
+      "live": "/home/eloquenza/.config/noctalia/palettes/Selenized.json",
+      "state": "linked"
+    },
+    {
+      "repo": "noctalia/.config/noctalia/roles/selenized.json",
+      "live": "/home/eloquenza/.config/noctalia/roles/selenized.json",
+      "state": "linked"
+    },
+    {
+      "repo": "noctalia/.config/noctalia/templates/app-context.json",
+      "live": "/home/eloquenza/.config/noctalia/templates/app-context.json",
+      "state": "linked"
+    },
+    {
+      "repo": "noctalia/.config/noctalia/templates/apps/discord.theme.css",
+      "live": "/home/eloquenza/.config/noctalia/templates/apps/discord.theme.css",
+      "state": "linked"
+    },
+    {
+      "repo": "noctalia/.config/noctalia/templates/apps/fzf.fish",
+      "live": "/home/eloquenza/.config/noctalia/templates/apps/fzf.fish",
+      "state": "linked"
+    },
+    {
+      "repo": "noctalia/.config/noctalia/templates/apps/gtk3.css",
+      "live": "/home/eloquenza/.config/noctalia/templates/apps/gtk3.css",
+      "state": "linked"
+    },
+    {
+      "repo": "noctalia/.config/noctalia/templates/apps/spotify.css",
+      "live": "/home/eloquenza/.config/noctalia/templates/apps/spotify.css",
+      "state": "linked"
+    },
+    {
+      "repo": "noctalia/.config/noctalia/templates/apps/spotify.ini",
+      "live": "/home/eloquenza/.config/noctalia/templates/apps/spotify.ini",
+      "state": "linked"
+    },
+    {
+      "repo": "noctalia/.config/noctalia/templates/bat.tmTheme",
+      "live": "/home/eloquenza/.config/noctalia/templates/bat.tmTheme",
+      "state": "linked"
+    },
+    {
+      "repo": "noctalia/.config/noctalia/templates/betterbird.css",
+      "live": "/home/eloquenza/.config/noctalia/templates/betterbird.css",
+      "state": "linked"
+    },
+    {
+      "repo": "noctalia/.config/noctalia/templates/fastfetch.jsonc",
+      "live": "/home/eloquenza/.config/noctalia/templates/fastfetch.jsonc",
+      "state": "linked"
+    },
+    {
+      "repo": "noctalia/.config/noctalia/templates/firefox-pywalfox.json",
+      "live": "/home/eloquenza/.config/noctalia/templates/firefox-pywalfox.json",
+      "state": "linked"
+    },
+    {
+      "repo": "noctalia/.config/noctalia/templates/fish.fish",
+      "live": "/home/eloquenza/.config/noctalia/templates/fish.fish",
+      "state": "linked"
+    },
+    {
+      "repo": "noctalia/.config/noctalia/templates/gtk4.css",
+      "live": "/home/eloquenza/.config/noctalia/templates/gtk4.css",
+      "state": "linked"
+    },
+    {
+      "repo": "noctalia/.config/noctalia/templates/hypr-colors.lua",
+      "live": "/home/eloquenza/.config/noctalia/templates/hypr-colors.lua",
+      "state": "linked"
+    },
+    {
+      "repo": "noctalia/.config/noctalia/templates/kde.colors",
+      "live": "/home/eloquenza/.config/noctalia/templates/kde.colors",
+      "state": "linked"
+    },
+    {
+      "repo": "noctalia/.config/noctalia/templates/kitty.conf",
+      "live": "/home/eloquenza/.config/noctalia/templates/kitty.conf",
+      "state": "linked"
+    },
+    {
+      "repo": "noctalia/.config/noctalia/templates/neovim.lua",
+      "live": "/home/eloquenza/.config/noctalia/templates/neovim.lua",
+      "state": "linked"
+    },
+    {
+      "repo": "noctalia/.config/noctalia/templates/qt.conf",
+      "live": "/home/eloquenza/.config/noctalia/templates/qt.conf",
+      "state": "linked"
+    },
+    {
+      "repo": "noctalia/.config/noctalia/templates/steam.css",
+      "live": "/home/eloquenza/.config/noctalia/templates/steam.css",
+      "state": "linked"
+    },
+    {
+      "repo": "noctalia/.config/noctalia/templates/vscode-theme.json",
+      "live": "/home/eloquenza/.config/noctalia/templates/vscode-theme.json",
+      "state": "linked"
+    },
+    {
+      "repo": "noctalia/.config/noctalia/templates/wezterm.toml",
+      "live": "/home/eloquenza/.config/noctalia/templates/wezterm.toml",
+      "state": "linked"
+    },
+    {
+      "repo": "ntpd/etc/ntp.conf",
+      "live": "/etc/ntp.conf",
+      "state": "DIFFERENT"
+    },
+    {
+      "repo": "nvim/.config/nvim/init.lua",
+      "live": "/home/eloquenza/.config/nvim/init.lua",
+      "state": "linked"
+    },
+    {
+      "repo": "nvim/.ycm_extra_conf.py",
+      "live": "/home/eloquenza/.ycm_extra_conf.py",
+      "state": "missing"
+    },
+    {
+      "repo": "pacman/etc/pacman.d/hooks/mirrorupgrade.hook",
+      "live": "/etc/pacman.d/hooks/mirrorupgrade.hook",
+      "state": "missing"
+    },
+    {
+      "repo": "pacman/etc/pacman.d/hooks/nvidia.hook",
+      "live": "/etc/pacman.d/hooks/nvidia.hook",
+      "state": "missing"
+    },
+    {
+      "repo": "pacman/etc/pacman.d/hooks/paccache-clearing.hook",
+      "live": "/etc/pacman.d/hooks/paccache-clearing.hook",
+      "state": "missing"
+    },
+    {
+      "repo": "pacman/etc/pacman.d/hooks/stop-wine-associations.hook",
+      "live": "/etc/pacman.d/hooks/stop-wine-associations.hook",
+      "state": "missing"
+    },
+    {
+      "repo": "picom/.config/picom.conf",
+      "live": "/home/eloquenza/.config/picom.conf",
+      "state": "missing"
+    },
+    {
+      "repo": "polybar/checkupdate.sh",
+      "live": "/home/eloquenza/.config/polybar/checkupdate.sh",
+      "state": "missing"
+    },
+    {
+      "repo": "polybar/config",
+      "live": "/home/eloquenza/.config/polybar/config",
+      "state": "DIFFERENT"
+    },
+    {
+      "repo": "polybar/launch.sh",
+      "live": "/home/eloquenza/.config/polybar/launch.sh",
+      "state": "DIFFERENT"
+    },
+    {
+      "repo": "polybar/mpris.sh",
+      "live": "/home/eloquenza/.config/polybar/mpris.sh",
+      "state": "missing"
+    },
+    {
+      "repo": "polybar/openweathermap.sh",
+      "live": "/home/eloquenza/.config/polybar/openweathermap.sh",
+      "state": "missing"
+    },
+    {
+      "repo": "polybar/pavolume.sh",
+      "live": "/home/eloquenza/.config/polybar/pavolume.sh",
+      "state": "missing"
+    },
+    {
+      "repo": "polybar/redshift.sh",
+      "live": "/home/eloquenza/.config/polybar/redshift.sh",
+      "state": "missing"
+    },
+    {
+      "repo": "polybar/spotipyClient.py",
+      "live": "/home/eloquenza/.config/polybar/spotipyClient.py",
+      "state": "missing"
+    },
+    {
+      "repo": "polybar/switch-to-mails.sh",
+      "live": "/home/eloquenza/.config/polybar/switch-to-mails.sh",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/colors.json",
+      "live": "/home/eloquenza/.config/powerline/colors.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/colorschemes/default.json",
+      "live": "/home/eloquenza/.config/powerline/colorschemes/default.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/colorschemes/ipython/__main__.json",
+      "live": "/home/eloquenza/.config/powerline/colorschemes/ipython/__main__.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/colorschemes/pdb/__main__.json",
+      "live": "/home/eloquenza/.config/powerline/colorschemes/pdb/__main__.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/colorschemes/pdb/default.json",
+      "live": "/home/eloquenza/.config/powerline/colorschemes/pdb/default.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/colorschemes/pdb/solarized.json",
+      "live": "/home/eloquenza/.config/powerline/colorschemes/pdb/solarized.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/colorschemes/shell/__main__.json",
+      "live": "/home/eloquenza/.config/powerline/colorschemes/shell/__main__.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/colorschemes/shell/default.json",
+      "live": "/home/eloquenza/.config/powerline/colorschemes/shell/default.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/colorschemes/shell/solarized.json",
+      "live": "/home/eloquenza/.config/powerline/colorschemes/shell/solarized.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/colorschemes/solarized.json",
+      "live": "/home/eloquenza/.config/powerline/colorschemes/solarized.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/colorschemes/tmux/default.json",
+      "live": "/home/eloquenza/.config/powerline/colorschemes/tmux/default.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/colorschemes/tmux/solarized.json",
+      "live": "/home/eloquenza/.config/powerline/colorschemes/tmux/solarized.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/colorschemes/vim/__main__.json",
+      "live": "/home/eloquenza/.config/powerline/colorschemes/vim/__main__.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/colorschemes/vim/default.json",
+      "live": "/home/eloquenza/.config/powerline/colorschemes/vim/default.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/colorschemes/vim/solarized.json",
+      "live": "/home/eloquenza/.config/powerline/colorschemes/vim/solarized.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/colorschemes/vim/solarizedlight.json",
+      "live": "/home/eloquenza/.config/powerline/colorschemes/vim/solarizedlight.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/config.json",
+      "live": "/home/eloquenza/.config/powerline/config.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/themes/ascii.json",
+      "live": "/home/eloquenza/.config/powerline/themes/ascii.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/themes/ipython/in.json",
+      "live": "/home/eloquenza/.config/powerline/themes/ipython/in.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/themes/ipython/in2.json",
+      "live": "/home/eloquenza/.config/powerline/themes/ipython/in2.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/themes/ipython/out.json",
+      "live": "/home/eloquenza/.config/powerline/themes/ipython/out.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/themes/ipython/rewrite.json",
+      "live": "/home/eloquenza/.config/powerline/themes/ipython/rewrite.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/themes/pdb/default.json",
+      "live": "/home/eloquenza/.config/powerline/themes/pdb/default.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/themes/powerline.json",
+      "live": "/home/eloquenza/.config/powerline/themes/powerline.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/themes/powerline_terminus.json",
+      "live": "/home/eloquenza/.config/powerline/themes/powerline_terminus.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/themes/powerline_unicode7.json",
+      "live": "/home/eloquenza/.config/powerline/themes/powerline_unicode7.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/themes/shell/__main__.json",
+      "live": "/home/eloquenza/.config/powerline/themes/shell/__main__.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/themes/shell/continuation.json",
+      "live": "/home/eloquenza/.config/powerline/themes/shell/continuation.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/themes/shell/default.json",
+      "live": "/home/eloquenza/.config/powerline/themes/shell/default.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/themes/shell/default_leftonly.json",
+      "live": "/home/eloquenza/.config/powerline/themes/shell/default_leftonly.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/themes/shell/select.json",
+      "live": "/home/eloquenza/.config/powerline/themes/shell/select.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/themes/tmux/default.json",
+      "live": "/home/eloquenza/.config/powerline/themes/tmux/default.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/themes/unicode.json",
+      "live": "/home/eloquenza/.config/powerline/themes/unicode.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/themes/unicode_terminus.json",
+      "live": "/home/eloquenza/.config/powerline/themes/unicode_terminus.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/themes/unicode_terminus_condensed.json",
+      "live": "/home/eloquenza/.config/powerline/themes/unicode_terminus_condensed.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/themes/vim/__main__.json",
+      "live": "/home/eloquenza/.config/powerline/themes/vim/__main__.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/themes/vim/cmdwin.json",
+      "live": "/home/eloquenza/.config/powerline/themes/vim/cmdwin.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/themes/vim/default.json",
+      "live": "/home/eloquenza/.config/powerline/themes/vim/default.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/themes/vim/help.json",
+      "live": "/home/eloquenza/.config/powerline/themes/vim/help.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/themes/vim/plugin_commandt.json",
+      "live": "/home/eloquenza/.config/powerline/themes/vim/plugin_commandt.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/themes/vim/plugin_gundo-preview.json",
+      "live": "/home/eloquenza/.config/powerline/themes/vim/plugin_gundo-preview.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/themes/vim/plugin_gundo.json",
+      "live": "/home/eloquenza/.config/powerline/themes/vim/plugin_gundo.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/themes/vim/plugin_nerdtree.json",
+      "live": "/home/eloquenza/.config/powerline/themes/vim/plugin_nerdtree.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/themes/vim/quickfix.json",
+      "live": "/home/eloquenza/.config/powerline/themes/vim/quickfix.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/themes/vim/tabline.json",
+      "live": "/home/eloquenza/.config/powerline/themes/vim/tabline.json",
+      "state": "missing"
+    },
+    {
+      "repo": "powerline/themes/wm/default.json",
+      "live": "/home/eloquenza/.config/powerline/themes/wm/default.json",
+      "state": "missing"
+    },
+    {
+      "repo": "pulse/etc/pulse/daemon.conf",
+      "live": "/etc/pulse/daemon.conf",
+      "state": "missing"
+    },
+    {
+      "repo": "pulse/etc/pulse/default.pa",
+      "live": "/etc/pulse/default.pa",
+      "state": "missing"
+    },
+    {
+      "repo": "readline/.inputrc",
+      "live": "/home/eloquenza/.inputrc",
+      "state": "missing"
+    },
+    {
+      "repo": "redshift/.config/redshift/hooks/period-changed-notification.sh",
+      "live": "/home/eloquenza/.config/redshift/hooks/period-changed-notification.sh",
+      "state": "missing"
+    },
+    {
+      "repo": "redshift/.config/redshift/redshift.conf",
+      "live": "/home/eloquenza/.config/redshift/redshift.conf",
+      "state": "missing"
+    },
+    {
+      "repo": "rofi/.config/rofi/config.rasi",
+      "live": "/home/eloquenza/.config/rofi/config.rasi",
+      "state": "linked"
+    },
+    {
+      "repo": "scripts/.local/bin/scripts/.gitignore",
+      "live": "/home/eloquenza/.local/bin/scripts/.gitignore",
+      "state": "missing"
+    },
+    {
+      "repo": "scripts/.local/bin/scripts/disable-dev-mode",
+      "live": "/home/eloquenza/.local/bin/scripts/disable-dev-mode",
+      "state": "missing"
+    },
+    {
+      "repo": "scripts/.local/bin/scripts/move-monitor-position.sh",
+      "live": "/home/eloquenza/.local/bin/scripts/move-monitor-position.sh",
+      "state": "missing"
+    },
+    {
+      "repo": "scripts/.local/bin/scripts/ocr-to-clipboard.sh",
+      "live": "/home/eloquenza/.local/bin/scripts/ocr-to-clipboard.sh",
+      "state": "missing"
+    },
+    {
+      "repo": "scripts/.local/bin/scripts/start-dev-mode",
+      "live": "/home/eloquenza/.local/bin/scripts/start-dev-mode",
+      "state": "missing"
+    },
+    {
+      "repo": "scripts/.local/bin/scripts/switch-audio-output.sh",
+      "live": "/home/eloquenza/.local/bin/scripts/switch-audio-output.sh",
+      "state": "missing"
+    },
+    {
+      "repo": "scripts/.local/bin/scripts/switch-portal-impl.sh",
+      "live": "/home/eloquenza/.local/bin/scripts/switch-portal-impl.sh",
+      "state": "missing"
+    },
+    {
+      "repo": "scripts/.local/bin/scripts/switch-television-output.sh",
+      "live": "/home/eloquenza/.local/bin/scripts/switch-television-output.sh",
+      "state": "missing"
+    },
+    {
+      "repo": "scripts/.local/bin/scripts/wine32kill",
+      "live": "/home/eloquenza/.local/bin/scripts/wine32kill",
+      "state": "missing"
+    },
+    {
+      "repo": "scripts/.local/bin/scripts/wine64kill",
+      "live": "/home/eloquenza/.local/bin/scripts/wine64kill",
+      "state": "missing"
+    },
+    {
+      "repo": "shell/.bash_aliases",
+      "live": "/home/eloquenza/.bash_aliases",
+      "state": "missing"
+    },
+    {
+      "repo": "shell/.bash_functions",
+      "live": "/home/eloquenza/.bash_functions",
+      "state": "missing"
+    },
+    {
+      "repo": "shell/.bashrc",
+      "live": "/home/eloquenza/.bashrc",
+      "state": "DIFFERENT"
+    },
+    {
+      "repo": "spicetify/.config/spicetify/config.ini",
+      "live": "/home/eloquenza/.config/spicetify/config.ini",
+      "state": "missing"
+    },
+    {
+      "repo": "tmux/.tmux.conf",
+      "live": "/home/eloquenza/.tmux.conf",
+      "state": "missing"
+    },
+    {
+      "repo": "unbound/etc/unbound/unbound.conf",
+      "live": "/etc/unbound/unbound.conf",
+      "state": "missing"
+    },
+    {
+      "repo": "unbound/usr/lib/systemd/system/unbound.service",
+      "live": "/usr/lib/systemd/system/unbound.service",
+      "state": "missing"
+    },
+    {
+      "repo": "vscode/pcquenza.code-profile",
+      "live": "/home/eloquenza/.config/Code/User/pcquenza.code-profile",
+      "state": "missing"
+    },
+    {
+      "repo": "vscode/settings.json",
+      "live": "/home/eloquenza/.config/Code/User/settings.json",
+      "state": "DIFFERENT"
+    },
+    {
+      "repo": "wezterm/wezterm.lua",
+      "live": "/home/eloquenza/.config/wezterm/wezterm.lua",
+      "state": "linked"
+    },
+    {
+      "repo": "xdg/.config/user-dirs.dirs",
+      "live": "/home/eloquenza/.config/user-dirs.dirs",
+      "state": "DIFFERENT"
+    }
+  ],
+  "additional_comparisons": [
+    {
+      "repo": "picom/.config/picom.conf",
+      "live": "/home/eloquenza/.config/picom/picom.conf",
+      "state": "DIFFERENT; live path differs from conventional mapping"
+    },
+    {
+      "repo": "git/.gitconfig",
+      "live": "/home/eloquenza/.config/git/.gitconfig",
+      "state": "linked; not included in observed git config origins"
+    },
+    {
+      "repo": "readline/.inputrc",
+      "live": "/home/eloquenza/.config/readline/inputrc",
+      "state": "linked"
+    }
+  ],
+  "packages": {
+    "installed_count": 2406,
+    "explicit_count": 492,
+    "explicit_native": [
+      "accountsservice",
+      "adlplug-lv2",
+      "adw-gtk-theme",
+      "adwaita-color-schemes",
+      "aida-x-lv2",
+      "alsa-firmware",
+      "alsa-plugins",
+      "alsa-tools",
+      "alsa-utils",
+      "ambix-lv2",
+      "amd-ucode",
+      "amsynth",
+      "amsynth-common",
+      "amsynth-dssi",
+      "amsynth-lv2",
+      "amsynth-standalone",
+      "amsynth-vst",
+      "anki",
+      "ansible",
+      "arduino-cli",
+      "artyfx",
+      "aspell",
+      "audacious",
+      "avldrums.lv2",
+      "avr-gcc",
+      "avr-libc",
+      "avrdude",
+      "awesome-terminal-fonts",
+      "base",
+      "base-devel",
+      "bash-completion",
+      "bchoppr",
+      "betterbird-bin",
+      "bind",
+      "bitwarden",
+      "blop.lv2",
+      "blueman",
+      "bluez",
+      "bluez-hid2hci",
+      "bluez-libs",
+      "bluez-utils",
+      "bpftune-git",
+      "brightnessctl",
+      "bsequencer",
+      "bshapr",
+      "bslizr",
+      "btop",
+      "btrfs-assistant",
+      "btrfs-desktop-notification",
+      "btrfs-progs",
+      "cachy-update",
+      "cachyos-fish-config",
+      "cachyos-gaming-applications",
+      "cachyos-gaming-meta",
+      "cachyos-hello",
+      "cachyos-hooks",
+      "cachyos-i3wm-settings",
+      "cachyos-kernel-manager",
+      "cachyos-keyring",
+      "cachyos-mirrorlist",
+      "cachyos-packageinstaller",
+      "cachyos-picom-config",
+      "cachyos-plymouth-bootanimation",
+      "cachyos-rate-mirrors",
+      "cachyos-settings",
+      "cachyos-snapper-support",
+      "cachyos-v3-mirrorlist",
+      "cachyos-v4-mirrorlist",
+      "cachyos-wallpapers",
+      "calf",
+      "cantarell-fonts",
+      "cardinal-lv2",
+      "cava",
+      "chaotic-keyring",
+      "chaotic-mirrorlist",
+      "chromium-extension-web-store",
+      "chwd",
+      "claude-code",
+      "cliphist",
+      "code",
+      "code-features",
+      "code-marketplace",
+      "cpupower",
+      "cryptsetup",
+      "cups",
+      "cups-filters",
+      "cups-pdf",
+      "curl-impersonate",
+      "ddcutil",
+      "device-mapper",
+      "dhclient",
+      "diffutils",
+      "discord",
+      "distrho-ports-lv2",
+      "dmemcg-booster",
+      "dmidecode",
+      "dmraid",
+      "dnsmasq",
+      "docker",
+      "docker-compose",
+      "dosfstools",
+      "downgrade",
+      "dpf-plugins-lv2",
+      "dragonfly-reverb-lv2",
+      "drumgizmo-lv2",
+      "drumkv1-lv2",
+      "duf",
+      "dunst",
+      "e2fsprogs",
+      "easyeffects",
+      "efibootmgr",
+      "efitools",
+      "element",
+      "element-desktop",
+      "elephantdsp-roomreverb-lv2",
+      "eq10q",
+      "espeak-ng",
+      "eteroj.lv2",
+      "ethtool",
+      "evtest",
+      "ex-vi-compat",
+      "exfatprogs",
+      "f2fs-tools",
+      "fabla",
+      "fastfetch",
+      "ffmpegthumbnailer",
+      "firefox-nightly-bin",
+      "flameshot",
+      "fomp.lv2",
+      "foomatic-db",
+      "foomatic-db-engine",
+      "foomatic-db-gutenprint-ppds",
+      "foomatic-db-ppds",
+      "fsarchiver",
+      "geoclue",
+      "geonkick-lv2",
+      "ghostscript",
+      "gifski",
+      "gimp",
+      "git",
+      "glances",
+      "gmsynth.lv2",
+      "gnome-bluetooth-3.0",
+      "gnome-keyring",
+      "gptfdisk",
+      "gpu-screen-recorder",
+      "gradia",
+      "gsfonts",
+      "gspell",
+      "gst-libav",
+      "gst-plugin-pipewire",
+      "gst-plugin-va",
+      "gst-plugins-bad",
+      "gst-plugins-ugly",
+      "gtkspell3",
+      "guitarix",
+      "guvcview",
+      "gvfs",
+      "gxplugins.lv2",
+      "haveged",
+      "hdparm",
+      "hip-runtime-amd",
+      "hunspell-de",
+      "hunspell-en_us",
+      "hwdetect",
+      "hwinfo",
+      "hypridle",
+      "hyprland-git",
+      "hyprlock-git",
+      "hyprpaper-git",
+      "hyprpicker",
+      "hyprpolkitagent",
+      "hyprshot",
+      "i3-wm",
+      "img2pdf",
+      "inetutils",
+      "infamousplugins",
+      "intel-compute-runtime",
+      "iptables",
+      "iwd",
+      "jc303-lv2",
+      "jfsutils",
+      "kdeconnect",
+      "kitty",
+      "kooha",
+      "krita",
+      "kvantum",
+      "kvantum-theme-libadwaita-git",
+      "languagetool",
+      "less",
+      "lib32-mesa",
+      "lib32-opencl-mesa",
+      "lib32-vulkan-radeon",
+      "libappimage",
+      "libdvdcss",
+      "libfido2",
+      "libgsf",
+      "libopenraw",
+      "libreoffice-fresh",
+      "libva-utils",
+      "libwnck3",
+      "limine",
+      "limine-mkinitcpio-hook",
+      "limine-snapper-sync",
+      "linux-cachyos",
+      "linux-cachyos-headers",
+      "linux-cachyos-lts",
+      "linux-cachyos-lts-headers",
+      "linux-firmware",
+      "liquidsfz-lv2",
+      "localsend",
+      "logrotate",
+      "lsb-release",
+      "lsp-plugins-lv2",
+      "lsscsi",
+      "lv2-example-plugins",
+      "lv2file",
+      "lvm2",
+      "lxappearance",
+      "man-db",
+      "man-pages",
+      "master_me-lv2",
+      "matugen",
+      "mda.lv2",
+      "mdadm",
+      "meld",
+      "mephisto.lv2",
+      "mermaid-cli",
+      "mesa-utils",
+      "midi_matrix.lv2",
+      "millennium",
+      "miopen-hip",
+      "mission-center",
+      "mkinitcpio",
+      "modemmanager",
+      "moony.lv2",
+      "mousetweaks",
+      "mpv",
+      "mpvpaper",
+      "mtools",
+      "nano",
+      "nano-syntax-highlighting",
+      "ncdu",
+      "neovim",
+      "net-tools",
+      "netctl",
+      "network-manager-applet",
+      "networkmanager",
+      "networkmanager-openvpn",
+      "nfs-utils",
+      "nilfs-utils",
+      "nm-connection-editor",
+      "noctalia",
+      "noise-repellent",
+      "noto-color-emoji-fontconfig",
+      "noto-fonts",
+      "noto-fonts-cjk",
+      "noto-fonts-emoji",
+      "npm",
+      "nss-mdns",
+      "ntp",
+      "nuspell",
+      "nvtop",
+      "nwg-look",
+      "obs-gstreamer",
+      "obs-studio",
+      "obs-vkcapture",
+      "obsidian",
+      "octopi",
+      "odin2-synthesizer-lv2",
+      "okular",
+      "openai-codex",
+      "opencl-headers",
+      "opencl-mesa",
+      "openssh",
+      "opnplug-lv2",
+      "orca",
+      "os-prober",
+      "otf-fira-mono",
+      "otf-fira-sans",
+      "otf-font-awesome",
+      "pacman-contrib",
+      "pacmanlogviewer",
+      "padthv1-lv2",
+      "pam-u2f",
+      "pandoc-cli",
+      "paru",
+      "patchmatrix",
+      "path-of-building-community-git",
+      "pavucontrol",
+      "pdftk",
+      "perl",
+      "pinta",
+      "pipewire-alsa",
+      "pipewire-pulse",
+      "pix",
+      "pkgfile",
+      "plantuml",
+      "plantuml-ascii-math",
+      "playerctl",
+      "plocate",
+      "plymouth",
+      "polkit-kde-agent",
+      "polybar",
+      "poppler-glib",
+      "power-profiles-daemon",
+      "powershell-bin",
+      "pv",
+      "pwvucontrol",
+      "python",
+      "python-curl_cffi",
+      "python-defusedxml",
+      "python-ijson",
+      "python-packaging",
+      "python-pipx",
+      "python-pywayland",
+      "python-toml",
+      "python-watchdog",
+      "qadwaitadecorations-qt6",
+      "qemu-full",
+      "qmidiarp-lv2",
+      "qt5ct",
+      "qt6-tools",
+      "qt6ct",
+      "quarto-cli-bin",
+      "rebuild-detector",
+      "reflector",
+      "ripgrep",
+      "ripgrep-all",
+      "rocm-hip-runtime",
+      "rocm-hip-sdk",
+      "rocm-opencl-runtime",
+      "rocm-opencl-sdk",
+      "rofi",
+      "rsync",
+      "rtkit",
+      "rubberband-lv2",
+      "rustup",
+      "s-nail",
+      "samplv1-lv2",
+      "satty",
+      "sbctl",
+      "scrcpy",
+      "sddm",
+      "setbfree-lv2",
+      "sfizz-lv2",
+      "sg-323-lv2",
+      "sg3_utils",
+      "sherlock.lv2",
+      "smartmontools",
+      "snapper",
+      "sof-firmware",
+      "sorcer",
+      "spectmorph-lv2",
+      "spotify-launcher",
+      "sudo",
+      "swappy",
+      "syntax-highlighting",
+      "synthv1-lv2",
+      "sysfsutils",
+      "system-config-printer",
+      "teamspeak3",
+      "telegram-desktop",
+      "tesseract",
+      "tesseract-data-chi_sim",
+      "tesseract-data-chi_tra",
+      "tesseract-data-eng",
+      "tesseract-data-jpn",
+      "tesseract-data-kor",
+      "tesseract-data-lat",
+      "tesseract-data-spa",
+      "texinfo",
+      "texlive-basic",
+      "texlive-bibtexextra",
+      "texlive-binextra",
+      "texlive-context",
+      "texlive-fontsextra",
+      "texlive-fontsrecommended",
+      "texlive-fontutils",
+      "texlive-formatsextra",
+      "texlive-games",
+      "texlive-humanities",
+      "texlive-langgerman",
+      "texlive-latex",
+      "texlive-latexextra",
+      "texlive-latexrecommended",
+      "texlive-luatex",
+      "texlive-mathscience",
+      "texlive-metapost",
+      "texlive-music",
+      "texlive-pictures",
+      "texlive-plaingeneric",
+      "texlive-pstricks",
+      "texlive-publishers",
+      "texlive-xetex",
+      "thunar",
+      "thunar-archive-plugin",
+      "tmux",
+      "torbrowser-launcher",
+      "tpm2-tools",
+      "translate-shell",
+      "transmission-qt",
+      "tree",
+      "ttf-bitstream-vera",
+      "ttf-dejavu",
+      "ttf-fira-code",
+      "ttf-fira-mono",
+      "ttf-firacode-nerd",
+      "ttf-jetbrains-mono-nerd",
+      "ttf-liberation",
+      "ttf-meslo-nerd",
+      "ttf-nerd-fonts-symbols",
+      "ttf-nerd-fonts-symbols-mono",
+      "ttf-opensans",
+      "ttf-roboto-mono",
+      "tumbler",
+      "ufw",
+      "ungoogled-chromium-bin",
+      "unrar",
+      "unzip",
+      "upower",
+      "usb_modeswitch",
+      "usbutils",
+      "uwsm",
+      "v4l2loopback-dkms",
+      "vaporizer2-lv2",
+      "vesktop-bin",
+      "vim",
+      "virt-manager",
+      "vkd3d",
+      "vlc-plugins-all",
+      "vm.lv2",
+      "vulkan-radeon",
+      "wayland-pipewire-idle-inhibit",
+      "webkitgtk-6.0",
+      "webp-pixbuf-loader",
+      "wev",
+      "wezterm",
+      "wf-recorder",
+      "wget",
+      "which",
+      "wireless-regdb",
+      "wireplumber",
+      "wl-clip-persist",
+      "wl-clipboard",
+      "wlsunset",
+      "wofi",
+      "wolf-shaper-lv2",
+      "wolf-spectrum",
+      "wpa_supplicant",
+      "wtype",
+      "x42-plugins-lv2",
+      "xarchiver",
+      "xdg-desktop-portal-hyprland-git",
+      "xdg-user-dirs",
+      "xf86-input-libinput",
+      "xf86-video-amdgpu",
+      "xfsprogs",
+      "xl2tpd",
+      "xmonk.lv2",
+      "xorg-server",
+      "xorg-xdpyinfo",
+      "xorg-xinit",
+      "xorg-xinput",
+      "xorg-xkill",
+      "xorg-xrandr",
+      "xorg-xwayland",
+      "xorg-xwininfo",
+      "yoshimi-lv2",
+      "yt-dlp",
+      "yubikey-manager",
+      "zam-plugins-lv2",
+      "zynaddsubfx"
+    ],
+    "explicit_foreign": [
+      "adwaita-qt5",
+      "adwaita-qt6",
+      "bibata-cursor-git",
+      "curseforge-appimage",
+      "ente-auth-bin",
+      "hyprpwcenter-git",
+      "hyprshade-git",
+      "hyprsunset-git",
+      "hyprwhspr-git",
+      "ob-xd-lv2",
+      "poe2-price-check",
+      "python-pywalfox",
+      "python312",
+      "qadwaitadecorations-qt5",
+      "rusty-path-of-building",
+      "simavr",
+      "solarized-sddm-theme",
+      "ttf-league-gothic",
+      "ttf-phosphor-icons"
+    ],
+    "all_foreign": [
+      "adwaita-qt5",
+      "adwaita-qt6",
+      "bibata-cursor-git",
+      "curseforge-appimage",
+      "ente-auth-bin",
+      "hyprpwcenter-git",
+      "hyprshade-git",
+      "hyprsunset-git",
+      "hyprwhspr-git",
+      "lib32-libid3tag",
+      "ob-xd-common",
+      "ob-xd-lv2",
+      "poe2-price-check",
+      "python-chevron",
+      "python-pywalfox",
+      "python312",
+      "qadwaitadecorations-qt5",
+      "qt5-wayland-decorations",
+      "rusty-path-of-building",
+      "simavr",
+      "solarized-sddm-theme",
+      "ttf-league-gothic",
+      "ttf-phosphor-icons"
+    ],
+    "foreign_definition": "not present in configured sync databases; AUR origin not proven"
+  },
+  "modified_package_backup_paths": [
+    "/etc/fstab",
+    "/etc/group",
+    "/etc/hosts",
+    "/etc/passwd",
+    "/etc/resolv.conf",
+    "/etc/shells",
+    "/etc/subgid",
+    "/etc/subuid",
+    "/etc/ufw/ufw.conf",
+    "/etc/ufw/user.rules",
+    "/etc/ufw/user6.rules",
+    "/etc/texmf/web2c/fmtutil.cnf",
+    "/etc/pacman.d/mirrorlist",
+    "/etc/locale.gen",
+    "/etc/mkinitcpio.conf",
+    "/etc/limine-snapper-sync.conf",
+    "/etc/plymouth/plymouthd.conf",
+    "/etc/libvirt/network.conf",
+    "/etc/spotify-launcher.conf",
+    "/etc/tpm2-tss/fapi-profiles/P_ECCP384SHA384.json",
+    "/etc/tpm2-tss/fapi-profiles/P_RSA3072SHA384.json",
+    "/etc/pacman.conf",
+    "/etc/glusterfs/glusterd.vol",
+    "/etc/ssh/sshd_config",
+    "/etc/conf.d/snapper"
+  ],
+  "unreadable_package_backup_paths": [
+    "/etc/crypttab",
+    "/etc/gshadow",
+    "/etc/shadow",
+    "/etc/libaudit.conf",
+    "/etc/default/useradd",
+    "/etc/cups/cupsd.conf",
+    "/etc/cups/snmp.conf",
+    "/etc/cups/printers.conf",
+    "/etc/cups/classes.conf",
+    "/etc/cups/cups-files.conf",
+    "/etc/libvirt/nwfilter/allow-arp.xml",
+    "/etc/libvirt/nwfilter/allow-dhcp-server.xml",
+    "/etc/libvirt/nwfilter/allow-dhcpv6-server.xml",
+    "/etc/libvirt/nwfilter/allow-dhcp.xml",
+    "/etc/libvirt/nwfilter/allow-dhcpv6.xml",
+    "/etc/libvirt/nwfilter/allow-incoming-ipv4.xml",
+    "/etc/libvirt/nwfilter/allow-incoming-ipv6.xml",
+    "/etc/libvirt/nwfilter/allow-ipv6.xml",
+    "/etc/libvirt/nwfilter/allow-ipv4.xml",
+    "/etc/libvirt/nwfilter/clean-traffic-gateway.xml",
+    "/etc/libvirt/nwfilter/clean-traffic.xml",
+    "/etc/libvirt/nwfilter/no-arp-ip-spoofing.xml",
+    "/etc/libvirt/nwfilter/no-arp-mac-spoofing.xml",
+    "/etc/libvirt/nwfilter/no-arp-spoofing.xml",
+    "/etc/libvirt/nwfilter/no-ip-multicast.xml",
+    "/etc/libvirt/nwfilter/no-ipv6-multicast.xml",
+    "/etc/libvirt/nwfilter/no-ip-spoofing.xml",
+    "/etc/libvirt/nwfilter/no-ipv6-spoofing.xml",
+    "/etc/libvirt/nwfilter/no-mac-spoofing.xml",
+    "/etc/libvirt/nwfilter/no-mac-broadcast.xml",
+    "/etc/libvirt/nwfilter/no-other-l2-traffic.xml",
+    "/etc/libvirt/nwfilter/no-other-rarp-traffic.xml",
+    "/etc/libvirt/nwfilter/qemu-announce-self-rarp.xml",
+    "/etc/libvirt/nwfilter/qemu-announce-self.xml",
+    "/etc/libvirt/qemu/networks/default.xml",
+    "/etc/named.conf",
+    "/etc/sudoers"
+  ],
+  "systemd_links": [
+    {
+      "scope": "system",
+      "path": "/etc/systemd/system/autovt@.service",
+      "target": "/usr/lib/systemd/system/getty@.service",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "system",
+      "path": "/etc/systemd/system/bluetooth.target.wants/bluetooth.service",
+      "target": "/usr/lib/systemd/system/bluetooth.service",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "system",
+      "path": "/etc/systemd/system/dbus-org.bluez.service",
+      "target": "/usr/lib/systemd/system/bluetooth.service",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "system",
+      "path": "/etc/systemd/system/dbus-org.freedesktop.Avahi.service",
+      "target": "/usr/lib/systemd/system/avahi-daemon.service",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "system",
+      "path": "/etc/systemd/system/dbus-org.freedesktop.nm-dispatcher.service",
+      "target": "/usr/lib/systemd/system/NetworkManager-dispatcher.service",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "system",
+      "path": "/etc/systemd/system/dbus-org.freedesktop.oom1.service",
+      "target": "/usr/lib/systemd/system/systemd-oomd.service",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "system",
+      "path": "/etc/systemd/system/dbus-org.freedesktop.resolve1.service",
+      "target": "/usr/lib/systemd/system/systemd-resolved.service",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "system",
+      "path": "/etc/systemd/system/dbus-org.freedesktop.timesync1.service",
+      "target": "/usr/lib/systemd/system/systemd-timesyncd.service",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "system",
+      "path": "/etc/systemd/system/default.target.wants/gnome-keyring-daemon.service",
+      "target": "/usr/lib/systemd/user/gnome-keyring-daemon.service",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "system",
+      "path": "/etc/systemd/system/display-manager.service",
+      "target": "/usr/lib/systemd/system/sddm.service",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "system",
+      "path": "/etc/systemd/system/getty.target.wants/getty@tty1.service",
+      "target": "/usr/lib/systemd/system/getty@.service",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "system",
+      "path": "/etc/systemd/system/gnome-keyring-daemon.service",
+      "target": "/usr/lib/systemd/user/gnome-keyring-daemon.service",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "system",
+      "path": "/etc/systemd/system/limine-snapper-watcher.service",
+      "target": "/usr/lib/systemd/system/limine-snapper-sync.service",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "system",
+      "path": "/etc/systemd/system/local-fs.target.wants/ananicy-cpp.service",
+      "target": "/usr/lib/systemd/system/ananicy-cpp.service",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "system",
+      "path": "/etc/systemd/system/multi-user.target.wants/NetworkManager.service",
+      "target": "/usr/lib/systemd/system/NetworkManager.service",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "system",
+      "path": "/etc/systemd/system/multi-user.target.wants/avahi-daemon.service",
+      "target": "/usr/lib/systemd/system/avahi-daemon.service",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "system",
+      "path": "/etc/systemd/system/multi-user.target.wants/bpftune.service",
+      "target": "/usr/lib/systemd/system/bpftune.service",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "system",
+      "path": "/etc/systemd/system/multi-user.target.wants/cachyos-iw-set-regdomain.path",
+      "target": "/usr/lib/systemd/system/cachyos-iw-set-regdomain.path",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "system",
+      "path": "/etc/systemd/system/multi-user.target.wants/cups.path",
+      "target": "/usr/lib/systemd/system/cups.path",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "system",
+      "path": "/etc/systemd/system/multi-user.target.wants/dmemcg-booster-system.service",
+      "target": "/usr/lib/systemd/system/dmemcg-booster-system.service",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "system",
+      "path": "/etc/systemd/system/multi-user.target.wants/limine-snapper-sync.service",
+      "target": "/usr/lib/systemd/system/limine-snapper-sync.service",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "system",
+      "path": "/etc/systemd/system/multi-user.target.wants/remote-fs.target",
+      "target": "/usr/lib/systemd/system/remote-fs.target",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "system",
+      "path": "/etc/systemd/system/multi-user.target.wants/scx_loader.service",
+      "target": "/usr/lib/systemd/system/scx_loader.service",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "system",
+      "path": "/etc/systemd/system/multi-user.target.wants/systemd-oomd.service",
+      "target": "/usr/lib/systemd/system/systemd-oomd.service",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "system",
+      "path": "/etc/systemd/system/multi-user.target.wants/ufw.service",
+      "target": "/usr/lib/systemd/system/ufw.service",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "system",
+      "path": "/etc/systemd/system/sockets.target.wants/avahi-daemon.socket",
+      "target": "/usr/lib/systemd/system/avahi-daemon.socket",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "system",
+      "path": "/etc/systemd/system/sockets.target.wants/cups.socket",
+      "target": "/usr/lib/systemd/system/cups.socket",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "system",
+      "path": "/etc/systemd/system/sockets.target.wants/docker.socket",
+      "target": "/usr/lib/systemd/system/docker.socket",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "system",
+      "path": "/etc/systemd/system/sockets.target.wants/systemd-oomd.socket",
+      "target": "/usr/lib/systemd/system/systemd-oomd.socket",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "system",
+      "path": "/etc/systemd/system/sockets.target.wants/systemd-resolved-monitor.socket",
+      "target": "/usr/lib/systemd/system/systemd-resolved-monitor.socket",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "system",
+      "path": "/etc/systemd/system/sockets.target.wants/systemd-resolved-varlink.socket",
+      "target": "/usr/lib/systemd/system/systemd-resolved-varlink.socket",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "system",
+      "path": "/etc/systemd/system/sockets.target.wants/systemd-userdbd.socket",
+      "target": "/usr/lib/systemd/system/systemd-userdbd.socket",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "system",
+      "path": "/etc/systemd/system/sysinit.target.wants/systemd-resolved.service",
+      "target": "/usr/lib/systemd/system/systemd-resolved.service",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "system",
+      "path": "/etc/systemd/system/sysinit.target.wants/systemd-timesyncd.service",
+      "target": "/usr/lib/systemd/system/systemd-timesyncd.service",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "system",
+      "path": "/etc/systemd/system/timers.target.wants/cachyos-rate-mirrors.timer",
+      "target": "/usr/lib/systemd/system/cachyos-rate-mirrors.timer",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "system",
+      "path": "/etc/systemd/system/timers.target.wants/fstrim.timer",
+      "target": "/usr/lib/systemd/system/fstrim.timer",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "system",
+      "path": "/etc/systemd/system/timers.target.wants/snapper-cleanup.timer",
+      "target": "/usr/lib/systemd/system/snapper-cleanup.timer",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "user",
+      "path": "/home/eloquenza/.config/systemd/user/dunst.service",
+      "target": "/dev/null",
+      "masked": true,
+      "target_exists": true
+    },
+    {
+      "scope": "user",
+      "path": "/home/eloquenza/.config/systemd/user/graphical-session.target.wants/arch-update-tray.service",
+      "target": "/usr/lib/systemd/user/arch-update-tray.service",
+      "masked": false,
+      "target_exists": false
+    },
+    {
+      "scope": "user",
+      "path": "/home/eloquenza/.config/systemd/user/graphical-session.target.wants/cliphist-image.service",
+      "target": "/home/eloquenza/.config/systemd/user/cliphist-image.service",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "user",
+      "path": "/home/eloquenza/.config/systemd/user/graphical-session.target.wants/cliphist-text.service",
+      "target": "/home/eloquenza/.config/systemd/user/cliphist-text.service",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "user",
+      "path": "/home/eloquenza/.config/systemd/user/graphical-session.target.wants/hypridle.service",
+      "target": "/home/eloquenza/.config/systemd/user/hypridle.service",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "user",
+      "path": "/home/eloquenza/.config/systemd/user/graphical-session.target.wants/hyprpolkitagent.service",
+      "target": "/usr/lib/systemd/user/hyprpolkitagent.service",
+      "masked": false,
+      "target_exists": true
+    },
+    {
+      "scope": "user",
+      "path": "/home/eloquenza/.config/systemd/user/hyprpaper.service",
+      "target": "/dev/null",
+      "masked": true,
+      "target_exists": true
+    },
+    {
+      "scope": "user",
+      "path": "/home/eloquenza/.config/systemd/user/timers.target.wants/arch-update.timer",
+      "target": "/usr/lib/systemd/user/arch-update.timer",
+      "masked": false,
+      "target_exists": true
+    }
+  ],
+  "vscode_extension_ids": [
+    "davidanson.vscode-markdownlint",
+    "dbaeumer.vscode-eslint",
+    "eamodio.gitlens",
+    "edwinhuish.better-comments-next",
+    "ginfuru.ginfuru-better-solarized-dark-theme",
+    "gruntfuggly.todo-tree",
+    "ms-azuretools.vscode-containers",
+    "ms-azuretools.vscode-docker",
+    "ms-python.debugpy",
+    "ms-python.python",
+    "ms-python.vscode-pylance",
+    "ms-python.vscode-python-envs",
+    "ms-vscode-remote.remote-containers",
+    "ms-vscode.powershell",
+    "pkief.material-icon-theme",
+    "redhat.java",
+    "redhat.vscode-yaml",
+    "streetsidesoftware.code-spell-checker",
+    "streetsidesoftware.code-spell-checker-german",
+    "streetsidesoftware.code-spell-checker-medical-terms",
+    "streetsidesoftware.code-spell-checker-scientific-terms",
+    "usernamehw.errorlens",
+    "vscjava.vscode-gradle",
+    "vscjava.vscode-java-debug",
+    "vscjava.vscode-java-dependency",
+    "vscjava.vscode-java-pack",
+    "vscjava.vscode-java-test",
+    "vscjava.vscode-maven",
+    "yzhang.markdown-all-in-one"
+  ],
+  "limits": [
+    "running service state unavailable; links are filesystem evidence only",
+    "backup checksum differences do not prove manual customization",
+    "not all package-owned files compared",
+    "candidate contents are not approved for publication",
+    "protected directories and files not elevated",
+    "generated files and account data not copied"
+  ]
+}
