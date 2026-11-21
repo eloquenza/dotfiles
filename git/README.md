@@ -14,6 +14,14 @@ GitHub CLI is required at `/usr/bin/gh`; its credentials remain in the CLI's
 own credential storage, not in this repository. Check configuration origins
 with `git config list --show-origin --show-scope`.
 
-This baseline adds no pager, pull/rebase policy, merge policy, or convenience
-aliases. Optional workflow additions require a separate decision. In the
-installed Git 2.56, an unconfigured pull defaults to fast-forward-only.
+## Pager
+
+Install git-delta. Delta highlights normal Git output and preserves patch shape
+through its color-only filter for interactive staging. Theme selection is
+automatic. Side-by-side output is optional: `git -c delta.side-by-side=true diff`.
+Use `git --no-pager diff` for raw output. A GIT_PAGER environment variable
+has priority over core.pager; this tool session exports GIT_PAGER=cat, so tests
+invoke delta directly or unset that override only in their child process.
+
+There is no global pull/rebase or merge-history policy. In the installed Git
+2.56, an unconfigured pull defaults to fast-forward-only.

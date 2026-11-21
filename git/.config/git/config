@@ -12,3 +12,9 @@
 [core]
 	fileMode = true
 	editor = nvim
+	pager = delta
+
+[interactive]
+    diffFilter = delta --color-only
+[delta]
+    navigate = true
