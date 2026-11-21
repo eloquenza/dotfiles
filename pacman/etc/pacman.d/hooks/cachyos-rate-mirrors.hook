@@ -1,0 +1,11 @@
+# Override the vendor hook that disables Reflector when it is upgraded.
+[Trigger]
+Operation = Install
+Operation = Upgrade
+Type = Package
+Target = reflector
+
+[Action]
+Description = Preserve the separate Reflector timer for EU Arch mirrors...
+When = PostTransaction
+Exec = /usr/bin/true
