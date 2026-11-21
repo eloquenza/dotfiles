@@ -292,7 +292,7 @@ hl.config({
 
     render = {
         -- auto, on with content type game
-        direct_scanout = 2,
+        direct_scanout = false,
         cm_auto_hdr = 0,
     },
 
