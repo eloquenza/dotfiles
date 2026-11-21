@@ -259,7 +259,8 @@ bindsym $mod+Shift+slash mark --add "swapee"; mode "swap"
 
 # start a terminal
 bindsym $mod+Shift+Return exec urxvt -e bash -c "tmux new-session"
-bindsym $mod+Return exec urxvt -e bash -c "tmux -q has-session -t $USER@$HOSTNAME && exec tmux attach-session -d -t $USER@$HOSTNAME || exec tmux new-session -n$USER -s$USER@$HOSTNAME"
+bindsym $mod+Return exec wezterm
+# bindsym $mod+Return exec urxvt -e bash -c "tmux -q has-session -t $USER@$HOSTNAME && exec tmux attach-session -d -t $USER@$HOSTNAME || exec tmux new-session -n$USER -s$USER@$HOSTNAME"
 
 # kill focused window
 bindsym $mod+Shift+q kill
