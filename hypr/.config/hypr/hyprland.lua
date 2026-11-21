@@ -77,7 +77,7 @@ hl.monitor({
     bitdepth = 10,
 --    bitdepth = 8,
     vrr = 2,
-    cm = "auto",
+    cm = "wide",
     sdrbrightness = 1.4,
     sdrsaturation = 1.5,
 })
@@ -89,7 +89,7 @@ hl.monitor({
     scale = "auto",
     bitdepth = 10,
     vrr = 2,
-    cm = "auto",
+    cm = "wide",
 })
 
 -- monitor=name, resolution@hz, position, scale, transform, transformnumber, mirror, monitorname, bitdepth, bitnumber
