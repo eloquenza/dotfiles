@@ -1,0 +1,4 @@
+#!/bin/sh
+# XDG autostart may run in either desktop; never start Picom in Wayland.
+[ "${XDG_SESSION_TYPE:-}" = x11 ] || exit 0
+exec picom --config "${XDG_CONFIG_HOME:-$HOME/.config}/picom/picom.conf" "$@"

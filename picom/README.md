@@ -17,3 +17,19 @@ just to demonstrate blur. Normal alpha blending is retained instead of
 transparent clipping, which interacts poorly with rounded corners. Removed
 options include fork-specific transition settings, refresh-rate, experimental
 backend flags, and obsolete GLX switches.
+
+## Startup
+
+Link `.local/bin/start-picom-x11` to `~/.local/bin/start-picom-x11` and
+`.config/autostart/picom.desktop` to `~/.config/autostart/picom.desktop`.
+The wrapper exits outside an X11 session and supplies the explicit config path.
+The user desktop entry overrides the vendor's same-named autostart entry.
+
+An XDG autostart runner starts it automatically. For a plain i3 session without
+an autostart runner, start `~/.local/bin/start-picom-x11` once after login.
+Do not configure a second startup method at the same time. Changing the
+repository config does not start Picom in the current Wayland session.
+
+Validate rendering on the actual Xorg monitors, especially fullscreen bypass
+and tearing with VSync disabled. Isolated software-rendered validation checks
+the v13 configuration and GLX startup, not real-display performance.

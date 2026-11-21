@@ -31,6 +31,8 @@ packages indiscriminately.
   [CPU policy](cpu/README.md), and [boot configuration](etc/README.md).
 - See [VS Code profiles](vscode/README.md), [Spotify integration](spicetify/README.md),
   and [optional tmux](tmux/README.md) for their separate setup steps.
+- [Git](git/README.md) uses the standard XDG config and ignore paths;
+  [Picom](picom/README.md) includes an X11-only startup wrapper.
 
 Generated themes, credentials, package caches, and runtime session state do not
 belong in configuration packages. Historical audit records remain in `audit/`;

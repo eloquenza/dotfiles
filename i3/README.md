@@ -12,9 +12,9 @@ Super+Shift+Return starts a separate process. tmux remains available manually.
   `~/.Xresources`. Shared palette/font settings remain; urxvt settings are gone.
 - Place `../dunst/dunstrc` at `~/.config/dunst/dunstrc` and link Rofi and Redshift
   from their home-relative `.config/` directories.
-- The existing Picom configuration is stored at `../picom/.config/picom.conf`;
-  install it at `~/.config/picom/picom.conf` or pass its path explicitly when
-  starting Picom. Its legacy options still warrant a separate review.
+- Link the home-relative config, X11-only wrapper, and desktop entry from
+  `../picom/`. See the [Picom setup](../picom/README.md) for placement and
+  startup behavior; its v13 configuration replaces the legacy options.
 - Install the shared helpers from `../scripts/.local/bin/scripts/` at their
   matching home path. The focused-window audio helper uses xdotool and
   pipewire-pulse, so it targets X11/Xwayland clients.

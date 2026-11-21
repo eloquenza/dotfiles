@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+NoDisplay=true
+Name=Picom
+GenericName=X compositor
+Comment=Start the compositor only in X11 sessions
+Categories=Utility;
+TryExec=picom
+Exec=sh -c "exec ~/.local/bin/start-picom-x11"
+StartupNotify=false
+Terminal=false
+Icon=compton
