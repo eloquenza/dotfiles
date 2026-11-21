@@ -76,7 +76,7 @@ hl.monitor({
     scale = "auto",
     bitdepth = 10,
 --    bitdepth = 8,
-    vrr = 1,
+    vrr = 2,
     cm = "auto",
     sdrbrightness = 1.4,
     sdrsaturation = 1.5,
@@ -88,7 +88,7 @@ hl.monitor({
     position = "auto-right",
     scale = "auto",
     bitdepth = 10,
-    vrr = 1,
+    vrr = 2,
     cm = "auto",
 })
 
