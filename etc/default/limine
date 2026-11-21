@@ -1,0 +1,4 @@
+ENABLE_ENROLL_LIMINE_CONFIG=yes
+ESP_PATH="/boot"
+KERNEL_CMDLINE[default]+="quiet splash rw rootflags=subvol=/@ rd.luks.uuid=45b773dd-e2f6-4cdb-9458-004fe024fde2 root=/dev/mapper/luks-45b773dd-e2f6-4cdb-9458-004fe024fde2"
+BOOT_ORDER="*, *lts, *fallback, Snapshots"
