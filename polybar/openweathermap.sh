@@ -1,88 +1,39 @@
 #!/bin/sh
-
-. ~/.secrets/openweathermap_secrets
-
-get_icon() {
-    case $1 in
-        01d) icon="";;
-        01n) icon="";;
-        02d) icon="";;
-        02n) icon="";;
-        03*) icon="";;
-        04*) icon="";;
-        09d) icon="";;
-        09n) icon="";;
-        10d) icon="";;
-        10n) icon="";;
-        11d) icon="";;
-        11n) icon="";;
-        13d) icon="";;
-        13n) icon="";;
-        50d) icon="";;
-        50n) icon="";;
-        *) icon="";
-    esac
-
-    echo $icon
-}
-
-get_duration() {
-
-    osname=$(uname -s)
-
-    case $osname in
-        *BSD) date -r "$1" -u +%H:%M;;
-        *) date --date="@$1" -u +%H:%M;;
-    esac
-
-}
-
-UNITS="metric"
-SYMBOL="°"
-
-if [ ! -z $OPENWEATHERMAP_CITY ]; then
-    current=$(curl -sf "http://api.openweathermap.org/data/2.5/weather?APPID=$OPENWEATHERMAP_KEY&id=$OPENWEATHERMAP_CITY&units=$UNITS")
-    forecast=$(curl -sf "http://api.openweathermap.org/data/2.5/forecast?APPID=$OPENWEATHERMAP_KEY&id=$OPENWEATHERMAP_CITY&units=$UNITS&cnt=1")
+# Optional weather: missing configuration must not break the X11 bar.
+config="${XDG_CONFIG_HOME:-$HOME/.config}/polybar/weather.env"
+if [ -r "$config" ]; then
+    . "$config"
+elif [ -r "$HOME/.secrets/openweathermap_secrets" ]; then
+    . "$HOME/.secrets/openweathermap_secrets"
+fi
+[ -n "${OPENWEATHERMAP_KEY:-}" ] || exit 0
+command -v curl >/dev/null 2>&1 || exit 0
+command -v jq >/dev/null 2>&1 || exit 0
+set -- --data-urlencode "appid=$OPENWEATHERMAP_KEY" --data 'units=metric'
+if [ -n "${OPENWEATHERMAP_LAT:-}" ] && [ -n "${OPENWEATHERMAP_LON:-}" ]; then
+    set -- "$@" --data-urlencode "lat=$OPENWEATHERMAP_LAT" --data-urlencode "lon=$OPENWEATHERMAP_LON"
+elif [ -n "${OPENWEATHERMAP_CITY:-}" ]; then
+    # Compatibility with the existing city-ID configuration; prefer coordinates.
+    set -- "$@" --data-urlencode "id=$OPENWEATHERMAP_CITY"
 else
-    location=$(curl -sf https://location.services.mozilla.com/v1/geolocate?key=geoclue)
-
-    if [ ! -z "$location" ]; then
-        location_lat="$(echo "$location" | jq '.location.lat')"
-        location_lon="$(echo "$location" | jq '.location.lng')"
-
-        current=$(curl -sf "http://api.openweathermap.org/data/2.5/weather?appid=$OPENWEATHERMAP_KEY&lat=$location_lat&lon=$location_lon&units=$UNITS")
-        forecast=$(curl -sf "http://api.openweathermap.org/data/2.5/forecast?APPID=$OPENWEATHERMAP_KEY&lat=$location_lat&lon=$location_lon&units=$UNITS&cnt=1")
+    exit 0
+fi
+current=$(curl --silent --fail --connect-timeout 5 --max-time 10 --get "$@" \
+    https://api.openweathermap.org/data/2.5/weather) || exit 0
+temp=$(printf '%s' "$current" | jq -er '.main.temp | numbers | round') || exit 0
+icon=$(printf '%s' "$current" | jq -er '.weather[0].icon') || exit 0
+case "$icon" in
+    01d) glyph='';; 01n) glyph='';; 02d) glyph='';; 02n) glyph='';;
+    03*) glyph='';; 04*) glyph='';; 09*) glyph='';; 10*) glyph='';;
+    11*) glyph='';; 13*) glyph='';; 50*) glyph='';; *) glyph='?';;
+esac
+trend=''
+if forecast=$(curl --silent --fail --connect-timeout 5 --max-time 10 --get "$@" \
+    --data 'cnt=1' https://api.openweathermap.org/data/2.5/forecast) && \
+    next=$(printf '%s' "$forecast" | jq -er '.list[0].main.temp | numbers | round'); then
+    if [ "$next" -gt "$temp" ]; then trend=" ↑ $next°C"
+    elif [ "$next" -lt "$temp" ]; then trend=" ↓ $next°C"
+    else trend=" → $next°C"
     fi
 fi
-
-if [ ! -z "$current" ] && [ ! -z "$forecast" ]; then
-    current_temp=$(echo "$current" | jq ".main.temp" | cut -d "." -f 1)
-    current_icon=$(echo "$current" | jq -r ".weather[0].icon")
-
-    forecast_temp=$(echo "$forecast" | jq ".list[].main.temp" | cut -d "." -f 1)
-    forecast_icon=$(echo "$forecast" | jq -r ".list[].weather[0].icon")
-
-
-    if [ "$current_temp" -gt "$forecast_temp" ]; then
-        trend=""
-    elif [ "$forecast_temp" -gt "$current_temp" ]; then
-        trend=""
-    else
-        trend=""
-    fi
-
-
-    sun_rise=$(echo "$current" | jq ".sys.sunrise")
-    sun_set=$(echo "$current" | jq ".sys.sunset")
-    now=$(date +%s)
-
-    if [ "$sun_rise" -gt "$now" ]; then
-        daytime=" $(get_duration "$((sun_rise-now))")"
-    elif [ "$sun_set" -gt "$now" ]; then
-        daytime=" $(get_duration "$((sun_set-now))")"
-    else
-        daytime=" $(get_duration "$((sun_rise-now))")"
-    fi
-
-    echo "%{T3}$(get_icon "$current_icon") %{T-}$current_temp$SYMBOL %{T3}$trend $(get_icon "$forecast_icon") %{T-}$forecast_temp$SYMBOL"
-fi
+printf '%s %s°C%s\n' "$glyph" "$temp" "$trend"
