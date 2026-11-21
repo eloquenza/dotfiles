@@ -2,7 +2,7 @@
     "gitlens.ai.model": "vscode",
     "gitlens.ai.vscode.model": "copilot:gpt-4.1",
     "workbench.iconTheme": "material-icon-theme",
-    "workbench.colorTheme": "Better Selenized Light",
+    "workbench.colorTheme": "Noctalia Selenized",
     "editor.fontFamily": "Fira Mono",
     "editor.formatOnSave": true,
     "editor.formatOnPaste": true,

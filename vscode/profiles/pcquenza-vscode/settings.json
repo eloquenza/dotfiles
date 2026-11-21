@@ -1,0 +1,261 @@
+{
+  "breadcrumbs.enabled": true,
+
+  "diffEditor.ignoreTrimWhitespace": false,
+
+  "editor.aiStats.enabled": true,
+  "editor.autoIndentOnPaste": true,
+  "editor.bracketPairColorization.enabled": true,
+  "editor.bracketPairColorization.independentColorPoolPerBracketType": true,
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": "explicit",
+    "source.fixAll": "explicit",
+  },
+  "editor.cursorSmoothCaretAnimation": "on",
+  "editor.fontFamily": "Fira Code",
+  "editor.codeLensFontFamily": "'Fira Code', monospace",
+  "editor.fontLigatures": true,
+  "editor.formatOnSave": true,
+  "editor.formatOnPaste": true,
+  "editor.formatOnType": false,
+  "editor.guides.bracketPairs": true,
+  "editor.inlayHints.enabled": "on", // perf: medium
+  "editor.letterSpacing": 0,
+  "editor.lineHeight": 0, // 0 = auto (usually best on Windows)
+  "editor.largeFileOptimizations": true,
+  "editor.minimap.showSlider": "always",
+  "editor.minimap.enabled": false,
+  "editor.mouseWheelZoom": true,
+  "editor.renderWhitespace": "all",
+  "editor.renderControlCharacters": true,
+  "editor.rulers": [72, 80, 140],
+  // Keep semantic highlighting if you like it; disable if you notice CPU spikes.
+  // (Setting exists; cost depends on language server + workspace size)
+  "editor.semanticHighlighting.enabled": true,
+  // Smoothness in scrolling/cursor movement (minor perf cost; usually fine)
+  "editor.smoothScrolling": true,
+  "editor.stickyScroll.enabled": true, // perf: low/medium
+  "editor.wordWrap": "bounded",
+
+  "explorer.confirmDelete": false,
+
+  "files.autoSave": "afterDelay",
+  "files.eol": "\n",
+  "files.insertFinalNewline": true,
+  "files.trimFinalNewlines": true,
+  "files.trimTrailingWhitespace": true,
+  "files.watcherExclude": {
+    "**/.git/**": true,
+    "**/.git/objects/**": true,
+    "**/.git/subtree-cache/**": true,
+    "**/node_modules/**": true,
+    "**/dist/**": true,
+    "**/build/**": true,
+    "**/.venv/**": true,
+    "**/.mypy_cache/**": true,
+    "**/.pytest_cache/**": true,
+  },
+
+  "search.exclude": {
+    "**/.git/**": true,
+    "**/node_modules": true,
+    "**/dist": true,
+    "**/build": true,
+    "**/.venv": true,
+  },
+
+  "window.titleBarStyle": "custom",
+  "window.zoomLevel": 0.4,
+
+  "workbench.iconTheme": "material-icon-theme",
+  "workbench.colorTheme": "Better Selenized Dark",
+  "workbench.editor.untitled.hint": "hidden",
+  "workbench.sideBar.location": "right",
+  "workbench.statusBar.visible": true,
+
+  // LLM / AI settings
+
+  "github.copilot.nextEditSuggestions.enabled": false,
+  "github.copilot.enable": {
+    "*": false,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false,
+    "latex": false,
+  },
+  "gitlens.ai.model": "vscode",
+  "gitlens.ai.vscode.model": "copilot:gpt-4.1",
+
+  // terminal settings
+
+  "terminal.integrated.defaultLocation": "view",
+  "terminal.integrated.defaultProfile.linux": "fish",
+  "terminal.integrated.defaultProfile.windows": "WSL: Arch (fish)",
+  "terminal.integrated.fontSize": 13,
+  // Terminal GPU accel: generally best at auto/on depending on system
+  "terminal.integrated.gpuAcceleration": "on",
+  "terminal.integrated.fontLigatures.enabled": true,
+  "terminal.integrated.fontLigatures.fallbackLigatures": [
+    "<--",
+    "<---",
+    "<<-",
+    "<-",
+    "->",
+    "->>",
+    "-->",
+    "--->",
+    "<==",
+    "<===",
+    "<<=",
+    "<=",
+    "=>",
+    "=>>",
+    "==>",
+    "===>",
+    ">=",
+    ">>=",
+    "<->",
+    "<-->",
+    "<--->",
+    "<---->",
+    "<=>",
+    "<==>",
+    "<===>",
+    "<====>",
+    "::",
+    ":::",
+    "<~~",
+    "</",
+    "</>",
+    "/>",
+    "~~>",
+    "==",
+    "!=",
+    "/=",
+    "~=",
+    "<>",
+    "===",
+    "!==",
+    "!===",
+    "<:",
+    ":=",
+    "*=",
+    "*+",
+    "<*",
+    "<*>",
+    "*>",
+    "<|",
+    "<|>",
+    "|>",
+    "+*",
+    "=*",
+    "=:",
+    ":>",
+    "/*",
+    "*/",
+    "+++",
+    "<!--",
+    "<!---",
+  ],
+  "terminal.integrated.profiles.windows": {
+    "PowerShell (pwsh)": {
+      "path": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+      "args": ["-NoLogo"],
+    },
+    "Windows PowerShell": {
+      "path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+      "args": ["-NoLogo"],
+    },
+    "CMD": {
+      "path": "C:\\Windows\\System32\\cmd.exe",
+    },
+    "WSL: Arch (fish)": {
+      "path": "C:\\Windows\\System32\\wsl.exe",
+      "args": ["-d", "archlinux", "--", "fish", "-l"],
+    },
+  },
+
+  // language settings
+  "typescript.disableAutomaticTypeAcquisition": true,
+  "typescript.updateImportsOnFileMove.enabled": "always",
+
+  "markdown.preview.fontSize": 18,
+  "markdown.preview.fontFamily": "Fira Sans",
+  "markdown.preview.breaks": true,
+  "markdown.preview.lineHeight": 1.5,
+  "[markdown]": {
+    "files.trimTrailingWhitespace": false,
+    "editor.rulers": [],
+    "editor.defaultFormatter": "yzhang.markdown-all-in-one",
+  },
+
+  // extension settings
+  "latex-workshop.latex.autoBuild.run": "never",
+  "latex-workshop.latex.watch.interval": 1000,
+  "latex-workshop.view.pdf.viewer": "browser",
+  "latex-workshop.latex.tools": [
+    {
+      "name": "latexmk-xelatex",
+      "command": "latexmk",
+      "args": [
+        "-xelatex",
+        "-f",
+        "-synctex=1",
+        "-interaction=nonstopmode",
+        "-file-line-error",
+        "-pdf",
+        "%DOC%",
+      ],
+    },
+    {
+      "name": "pdflatex",
+      "command": "pdflatex",
+      "args": [
+        "-synctex=1",
+        "-interaction=nonstopmode",
+        "-file-line-error",
+        "%DOC%",
+      ],
+    },
+    {
+      "name": "bibtex",
+      "command": "bibtex",
+      "args": ["%DOCFILE%"],
+    },
+  ],
+
+  "latex-workshop.latex.recipes": [
+    {
+      "name": "XELATEX",
+      "tools": ["latexmk-xelatex"],
+    },
+    {
+      "name": "pdflatex -> bibtex -> pdflatex*2",
+      "tools": ["pdflatex", "bibtex", "pdflatex", "pdflatex"],
+    },
+  ],
+
+  "todo-tree.defaultHighlight": {
+    "foreground": "green",
+    "type": "none",
+  },
+  "todo-tree.customHighlight": {
+    "TODO": {},
+    "FIXME": {},
+  },
+  "todo-tree.highlights.customHighlight": {
+    "TODO": {},
+    "FIXME": {},
+  },
+  "todo-tree.highlights.defaultHighlight": {
+    "foreground": "green",
+    "type": "none",
+  },
+
+  "spellright.language": ["de_DE", "en_US-large", "en_US"],
+  "spellright.documentTypes": ["markdown", "latex", "plaintext"],
+  "chat.viewSessions.orientation": "stacked",
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+}
