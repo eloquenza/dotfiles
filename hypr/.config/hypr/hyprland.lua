@@ -689,14 +689,14 @@ hl.window_rule({
     confine_pointer = true,
 })
 
+-- the Battle.net launcher belongs to gaming-social, not to the games
 hl.window_rule({
-    name = "game-content_3",
+    name = "battle-net-launcher",
     match = {
-        title = "^(.*(Battle.net).*)$",
+        title = "^Battle\\.net",
     },
 
     workspace = w4.id,
-    content = "game",
     tile = true,
     no_anim = true,
     no_blur = true,
