@@ -1,0 +1,6 @@
+{
+    "device": "alsa_input.pci-0000_11_00.6.analog-stereo",
+    "device-description": "Family 17h/19h/1ah HD Audio Controller Analog Stereo",
+    "device-profile": "analog-input-front-mic",
+    "preset-name": "fifine_masc_voice_noise_reduction"
+}
