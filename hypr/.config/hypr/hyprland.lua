@@ -633,46 +633,49 @@ hl.window_rule({
     no_anim = true,
 })
 
--- allow tearing for fullscreen games
--- title: Battle.net / steam_proton / Battle.net
--- title: Friends List / steam
+--- games
+-- Tag game windows first, then apply the effects to the tags. Rules are
+-- applied top to bottom, so a later rule can remove a tag again.
 hl.window_rule({
-    name = "game-content_1",
-    match = {
-        class = "^(.*(dota2|wow.exe).*)$",
-    },
+    name = "tag-game-class",
+    match = { class = "^(.*(dota2|wow.exe).*)$" },
+    tag = "+game",
+})
+hl.window_rule({
+    name = "tag-game-title",
+    match = { title = "^(.*(Diablo IV|Path of Exile|Satisfactory).*)$" },
+    tag = "+game",
+})
+
+-- Compositor-enforced pointer confinement. Games like Dota do not request a
+-- pointer constraint and only warp the cursor back each frame, so it escapes
+-- to DP-1 at the left edge.
+hl.window_rule({
+    name = "tag-confine",
+    match = { tag = "game" },
+    tag = "+confine",
+})
+
+-- fullscreen games on w1 with tearing allowed
+hl.window_rule({
+    name = "game",
+    match = { tag = "game" },
 
     fullscreen = true,
     workspace = w1.id,
     content = "game",
     immediate = true,
-    -- compositor-enforced confinement; games like Dota only warp the cursor
-    -- back each frame, so it otherwise escapes to DP-1 at the left edge
-    confine_pointer = true,
     tile = true,
     no_anim = true,
     no_blur = true,
     border_size = 1,
     no_shadow = true,
 })
-hl.window_rule({
-    name = "game-content_2",
-    match = {
-        title = "^(.*(Diablo IV|Path of Exile|Satisfactory).*)$",
-    },
 
-    fullscreen = true,
-    workspace = w1.id,
-    content = "game",
-    immediate = true,
-    -- compositor-enforced confinement; games like Dota only warp the cursor
-    -- back each frame, so it otherwise escapes to DP-1 at the left edge
+hl.window_rule({
+    name = "game-confine",
+    match = { tag = "confine" },
     confine_pointer = true,
-    tile = true,
-    no_anim = true,
-    no_blur = true,
-    border_size = 1,
-    no_shadow = true,
 })
 
 hl.window_rule({
