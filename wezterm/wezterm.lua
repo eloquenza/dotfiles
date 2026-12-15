@@ -31,8 +31,7 @@ resurrect.state_manager.periodic_save({
 --     wezterm.gui.gui_windows()[1]:toast_notification("resurrect", err, nil, 3000)
 -- end)
 
--- Seems best for latency / throughout, change to OpenGL, when seeing glitches
-config.front_end = "WebGpu"
+config.front_end = "OpenGL"
 
 config.max_fps = 144
 config.cursor_blink_rate = 0
@@ -61,8 +60,7 @@ if is_linux then
     config.font_size = 14.0
 
     config.default_prog = { "fish", "-l" }
-    -- disabled for now due to an issue in the wayland renderer with fractional scaling.
-    config.enable_wayland = false
+    config.enable_wayland = true
 end
 
 if is_windows then
