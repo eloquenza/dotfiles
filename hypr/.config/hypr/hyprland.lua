@@ -659,6 +659,13 @@ hl.window_rule({
     match = { tag = "game" },
     tag = "+confine",
 })
+-- Games that do not need edge panning stay unconfined, so the mouse can move
+-- straight over to the browser on DP-1.
+hl.window_rule({
+    name = "untag-confine",
+    match = { title = "^Path of Exile( 2)?$" },
+    tag = "-confine",
+})
 
 -- fullscreen games on w1 with tearing allowed
 hl.window_rule({
