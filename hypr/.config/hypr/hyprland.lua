@@ -589,7 +589,8 @@ hl.window_rule({
 hl.window_rule({
     name = "workspace-4",
     match = {
-        class = "^(.*(steam).*)$",
+        -- the Steam client only, not steam_app_<id> game windows
+        class = "^steam$",
     },
 
     workspace = w4.id,
@@ -636,15 +637,18 @@ hl.window_rule({
 --- games
 -- Tag game windows first, then apply the effects to the tags. Rules are
 -- applied top to bottom, so a later rule can remove a tag again.
+-- Every Steam and Proton game, including non-Steam shortcuts such as
+-- Battle.net with its games, has the class steam_app_<id>.
 hl.window_rule({
-    name = "tag-game-class",
-    match = { class = "^(.*(dota2|wow.exe).*)$" },
+    name = "tag-game",
+    match = { class = "^(dota2|steam_app_\\d+)$" },
     tag = "+game",
 })
+-- The Battle.net launcher shares the class of the games it starts.
 hl.window_rule({
-    name = "tag-game-title",
-    match = { title = "^(.*(Diablo IV|Path of Exile|Satisfactory).*)$" },
-    tag = "+game",
+    name = "untag-launcher",
+    match = { title = "^Battle\\.net" },
+    tag = "-game",
 })
 
 -- Compositor-enforced pointer confinement. Games like Dota do not request a
