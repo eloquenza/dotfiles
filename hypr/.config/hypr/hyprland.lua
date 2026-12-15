@@ -579,7 +579,7 @@ hl.window_rule({
 hl.window_rule({
     name = "workspace-5",
     match = {
-        class = "^(.*(Mail|Thunderbird|io.ente.auth|Bitwarden|eu.betterbird.Betterbird).*)$",
+        class = "^(io\\.ente\\.auth|Bitwarden|.*(Mail|Thunderbird|eu\\.betterbird\\.Betterbird).*)$",
     },
 
     workspace = w5.id,
@@ -589,7 +589,7 @@ hl.window_rule({
 hl.window_rule({
     name = "workspace-6",
     match = {
-        class = "^(.*(Spotify|spotify|easyeffects).*)$",
+        class = "^(Spotify|spotify|.*easyeffects.*)$",
     },
 
     workspace = w6.id,
