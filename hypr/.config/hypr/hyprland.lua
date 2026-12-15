@@ -518,13 +518,7 @@ hl.layer_rule({
 -- See https://wiki.hypr.land/Configuring/Window-Rules/ for more
 -- See https://wiki.hypr.land/Configuring/Workspace-Rules/ for workspace rules
 
---- Keep ordinary apps opaque, with transparency for terminals and editors.
-hl.window_rule({
-    name = "opacity-windows",
-    match = { class = ".*" },
-    opacity = "1.0 override 1.0 override",
-})
-
+--- Transparency for terminals and editors; other windows stay opaque by default.
 hl.window_rule({
     name = "opacity-editors-terminals",
     match = {
@@ -549,21 +543,6 @@ hl.window_rule({
 
     suppress_event = "maximize",
 })
-
---- opacity rule exceptions
--- let video be fully opaque
-
-hl.window_rule({
-    name = "video-no-opacity",
-    match = {
-        class = "^(.*firefox.*)$",
-        title = "^(.*(Netflix|YouTube|Twitch).*)$",
-    },
-
-    opacity = 1,
-})
--- (p.s. content:video didn't seem to work) as rules are just parsed once
--- i.e. setting a content type for an application doesn't make a general rule for all contents of type video work
 
 --- workspace w1 = primary
 hl.window_rule({
@@ -614,24 +593,6 @@ hl.window_rule({
     },
 
     workspace = w6.id,
-})
-
-hl.window_rule({
-    name = "flameshot-fixes",
-    match = {
-        class = "^(.*flameshot.*)$",
-        title = "^(.*flameshot.*)$",
-    },
-
-    move = {0, 0},
-    monitor = 0,
-    pin = true,
-    fullscreen = true,
-    float = true,
-    border_size = 0,
-    no_blur = true,
-    no_shadow = true,
-    no_anim = true,
 })
 
 --- games
@@ -703,20 +664,6 @@ hl.window_rule({
     border_size = 1,
     no_shadow = true,
 })
--- make sure xwaylandvideobridge behaves the way it should
-hl.window_rule({
-    name = "xwaylandvideobridge-fixes",
-    match = {
-        class = "^(.*xwaylandvideobridge.*)$",
-    },
-
-    no_initial_focus = true,
-    no_focus = true,
-    no_anim = true,
-    no_blur = true,
-    max_size = {1, 1},
-    opacity = 0.0,
-})
 
 hl.window_rule({
     name = "ee2-overlay-no-blur",
@@ -726,17 +673,6 @@ hl.window_rule({
     no_blur = true,
     no_dim = true,
 })
-
--- Fix some dragging issues with XWayland
--- hl.window_rule({
---     name = "xwayland-dragging-issues-fixes",
---     match = {xwayland = true
---
---     no_focus = true
---     float = true
---     fullscreen = false
---     pin = false
--- })
 
 --------------------------------------------------------------------------------
 -- AUTOSTART
