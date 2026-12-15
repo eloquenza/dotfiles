@@ -646,6 +646,9 @@ hl.window_rule({
     workspace = w1.id,
     content = "game",
     immediate = true,
+    -- compositor-enforced confinement; games like Dota only warp the cursor
+    -- back each frame, so it otherwise escapes to DP-1 at the left edge
+    confine_pointer = true,
     tile = true,
     no_anim = true,
     no_blur = true,
@@ -662,6 +665,9 @@ hl.window_rule({
     workspace = w1.id,
     content = "game",
     immediate = true,
+    -- compositor-enforced confinement; games like Dota only warp the cursor
+    -- back each frame, so it otherwise escapes to DP-1 at the left edge
+    confine_pointer = true,
     tile = true,
     no_anim = true,
     no_blur = true,
