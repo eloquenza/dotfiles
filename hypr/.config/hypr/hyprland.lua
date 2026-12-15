@@ -250,6 +250,10 @@ hl.config({
         allow_tearing = true,
         layout = "dwindle",
         resize_on_border = true,
+        -- Keep the border grab zone (border_size + this) inside gaps_out (12),
+        -- otherwise the grab zone of windows on DP-1 reaches across x=2560 into
+        -- DP-2 and a click at the left edge of a fullscreen game focuses them.
+        extend_border_grab_area = 8,
         border_size = 2,
         gaps_in = 6,
         gaps_out = 12,
